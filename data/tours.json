@@ -22,7 +22,7 @@
         "September",
         "October"
       ],
-      "priceFrom": 993,
+      "priceFrom": 1000,
       "currency": "USD",
       "image": "/assets/images/destinations/tash-rabat.jpg",
       "gallery": [],
@@ -42,7 +42,7 @@
         "perDayBase": 93,
         "organizerMarkup": 0.3,
         "minBillableParticipants": 1,
-        "displayFromPrice": 993
+        "displayFromPrice": 1000
       },
       "i18n": {
         "en": {
@@ -349,53 +349,53 @@
       "priceTable": [
         {
           "group": 1,
-          "perPerson": 3128,
-          "total": 3128
+          "perPerson": 3144,
+          "total": 3144
         },
         {
           "group": 2,
-          "perPerson": 1856,
-          "total": 3712
+          "perPerson": 1867,
+          "total": 3734
         },
         {
           "group": 3,
-          "perPerson": 1432,
-          "total": 4296
+          "perPerson": 1441,
+          "total": 4323
         },
         {
           "group": 4,
-          "perPerson": 1267,
-          "total": 5068
+          "perPerson": 1275,
+          "total": 5100
         },
         {
           "group": 5,
-          "perPerson": 1130,
-          "total": 5650
+          "perPerson": 1138,
+          "total": 5690
         },
         {
           "group": 6,
-          "perPerson": 1130,
-          "total": 6780
+          "perPerson": 1138,
+          "total": 6828
         },
         {
           "group": 7,
-          "perPerson": 1130,
-          "total": 7910
+          "perPerson": 1138,
+          "total": 7966
         },
         {
           "group": 8,
-          "perPerson": 1044,
-          "total": 8352
+          "perPerson": 1052,
+          "total": 8416
         },
         {
           "group": 9,
-          "perPerson": 993,
-          "total": 8937
+          "perPerson": 1000,
+          "total": 9000
         },
         {
           "group": 10,
-          "perPerson": 993,
-          "total": 9930
+          "perPerson": 1000,
+          "total": 10000
         }
       ]
     },
@@ -419,7 +419,7 @@
         "June",
         "October"
       ],
-      "priceFrom": 680,
+      "priceFrom": 694,
       "currency": "USD",
       "image": "/assets/images/destinations/kel-suu-valley.jpg",
       "gallery": [],
@@ -431,7 +431,7 @@
         "perDayBase": 236,
         "organizerMarkup": 0.3,
         "minBillableParticipants": 1,
-        "displayFromPrice": 680
+        "displayFromPrice": 694
       },
       "i18n": {
         "en": {
@@ -693,53 +693,53 @@
       "priceTable": [
         {
           "group": 1,
-          "perPerson": 1774,
-          "total": 1774
+          "perPerson": 1790,
+          "total": 1790
         },
         {
           "group": 2,
-          "perPerson": 1142,
-          "total": 2284
+          "perPerson": 1157,
+          "total": 2314
         },
         {
           "group": 3,
-          "perPerson": 932,
-          "total": 2796
+          "perPerson": 946,
+          "total": 2838
         },
         {
           "group": 4,
-          "perPerson": 932,
-          "total": 3728
+          "perPerson": 946,
+          "total": 3784
         },
         {
           "group": 5,
-          "perPerson": 873,
-          "total": 4365
+          "perPerson": 887,
+          "total": 4435
         },
         {
           "group": 6,
-          "perPerson": 843,
-          "total": 5058
+          "perPerson": 858,
+          "total": 5148
         },
         {
           "group": 7,
-          "perPerson": 796,
-          "total": 5572
+          "perPerson": 810,
+          "total": 5670
         },
         {
           "group": 8,
-          "perPerson": 701,
-          "total": 5608
+          "perPerson": 715,
+          "total": 5720
         },
         {
           "group": 9,
-          "perPerson": 680,
-          "total": 6120
+          "perPerson": 694,
+          "total": 6246
         },
         {
           "group": 10,
-          "perPerson": 680,
-          "total": 6800
+          "perPerson": 694,
+          "total": 6940
         }
       ]
     },
@@ -765,7 +765,7 @@
         "September",
         "October"
       ],
-      "priceFrom": 481,
+      "priceFrom": 495,
       "currency": "USD",
       "image": "/assets/images/tours/kazybek-tash-rabat-hiking/kazybek.jpg",
       "gallery": [],
@@ -777,7 +777,7 @@
         "perDayBase": 94,
         "organizerMarkup": 0.3,
         "minBillableParticipants": 1,
-        "displayFromPrice": 481
+        "displayFromPrice": 495
       },
       "i18n": {
         "en": {
@@ -1042,53 +1042,53 @@
       "priceTable": [
         {
           "group": 1,
-          "perPerson": 1364,
-          "total": 1364
+          "perPerson": 1377,
+          "total": 1377
         },
         {
           "group": 2,
-          "perPerson": 853,
-          "total": 1706
+          "perPerson": 867,
+          "total": 1734
         },
         {
           "group": 3,
-          "perPerson": 683,
-          "total": 2049
+          "perPerson": 697,
+          "total": 2091
         },
         {
           "group": 4,
-          "perPerson": 668,
-          "total": 2672
+          "perPerson": 682,
+          "total": 2728
         },
         {
           "group": 5,
-          "perPerson": 603,
-          "total": 3015
+          "perPerson": 617,
+          "total": 3085
         },
         {
           "group": 6,
-          "perPerson": 590,
-          "total": 3540
+          "perPerson": 604,
+          "total": 3624
         },
         {
           "group": 7,
-          "perPerson": 555,
-          "total": 3885
+          "perPerson": 569,
+          "total": 3983
         },
         {
           "group": 8,
-          "perPerson": 498,
-          "total": 3984
+          "perPerson": 512,
+          "total": 4096
         },
         {
           "group": 9,
-          "perPerson": 481,
-          "total": 4329
+          "perPerson": 495,
+          "total": 4455
         },
         {
           "group": 10,
-          "perPerson": 481,
-          "total": 4810
+          "perPerson": 495,
+          "total": 4950
         }
       ]
     },
@@ -1114,7 +1114,7 @@
         "August",
         "September"
       ],
-      "priceFrom": 621,
+      "priceFrom": 628,
       "currency": "USD",
       "image": "/assets/images/destinations/kel-suu-valley.jpg",
       "gallery": [],
@@ -1126,7 +1126,7 @@
         "perDayBase": 100,
         "organizerMarkup": 0.3,
         "minBillableParticipants": 1,
-        "displayFromPrice": 621
+        "displayFromPrice": 628
       },
       "i18n": {
         "en": {
@@ -1397,53 +1397,53 @@
       "priceTable": [
         {
           "group": 1,
-          "perPerson": 2023,
-          "total": 2023
+          "perPerson": 2030,
+          "total": 2030
         },
         {
           "group": 2,
-          "perPerson": 1201,
-          "total": 2402
+          "perPerson": 1208,
+          "total": 2416
         },
         {
           "group": 3,
-          "perPerson": 927,
-          "total": 2781
+          "perPerson": 934,
+          "total": 2802
         },
         {
           "group": 4,
-          "perPerson": 886,
-          "total": 3544
+          "perPerson": 893,
+          "total": 3572
         },
         {
           "group": 5,
-          "perPerson": 784,
-          "total": 3920
+          "perPerson": 791,
+          "total": 3955
         },
         {
           "group": 6,
-          "perPerson": 784,
-          "total": 4704
+          "perPerson": 791,
+          "total": 4746
         },
         {
           "group": 7,
-          "perPerson": 737,
-          "total": 5159
-        },
-        {
-          "group": 8,
-          "perPerson": 651,
+          "perPerson": 744,
           "total": 5208
         },
         {
+          "group": 8,
+          "perPerson": 658,
+          "total": 5264
+        },
+        {
           "group": 9,
-          "perPerson": 621,
-          "total": 5589
+          "perPerson": 628,
+          "total": 5652
         },
         {
           "group": 10,
-          "perPerson": 621,
-          "total": 6210
+          "perPerson": 628,
+          "total": 6280
         }
       ]
     },
@@ -1469,7 +1469,7 @@
         "August",
         "September"
       ],
-      "priceFrom": 688,
+      "priceFrom": 693,
       "currency": "USD",
       "image": "/assets/images/destinations/song-kul-horseman.webp",
       "gallery": [],
@@ -1482,7 +1482,7 @@
         "perDayBase": 100,
         "organizerMarkup": 0.3,
         "minBillableParticipants": 1,
-        "displayFromPrice": 688
+        "displayFromPrice": 693
       },
       "i18n": {
         "en": {
@@ -1774,53 +1774,53 @@
       "priceTable": [
         {
           "group": 1,
-          "perPerson": 2289,
-          "total": 2289
+          "perPerson": 2294,
+          "total": 2294
         },
         {
           "group": 2,
-          "perPerson": 1343,
-          "total": 2686
+          "perPerson": 1348,
+          "total": 2696
         },
         {
           "group": 3,
-          "perPerson": 1027,
-          "total": 3081
+          "perPerson": 1033,
+          "total": 3099
         },
         {
           "group": 4,
-          "perPerson": 968,
-          "total": 3872
+          "perPerson": 974,
+          "total": 3896
         },
         {
           "group": 5,
-          "perPerson": 854,
-          "total": 4270
+          "perPerson": 860,
+          "total": 4300
         },
         {
           "group": 6,
-          "perPerson": 854,
-          "total": 5124
+          "perPerson": 860,
+          "total": 5160
         },
         {
           "group": 7,
-          "perPerson": 818,
-          "total": 5726
+          "perPerson": 824,
+          "total": 5768
         },
         {
           "group": 8,
-          "perPerson": 724,
-          "total": 5792
+          "perPerson": 730,
+          "total": 5840
         },
         {
           "group": 9,
-          "perPerson": 688,
-          "total": 6192
+          "perPerson": 693,
+          "total": 6237
         },
         {
           "group": 10,
-          "perPerson": 688,
-          "total": 6880
+          "perPerson": 693,
+          "total": 6930
         }
       ]
     },
@@ -1846,7 +1846,7 @@
         "August",
         "September"
       ],
-      "priceFrom": 1007,
+      "priceFrom": 1035,
       "currency": "USD",
       "image": "/assets/images/destinations/kel-suu-valley.jpg",
       "gallery": [],
@@ -1859,58 +1859,58 @@
         "perDayBase": 97,
         "organizerMarkup": 0.3,
         "minBillableParticipants": 1,
-        "displayFromPrice": 1007
+        "displayFromPrice": 1035
       },
       "priceTable": [
         {
           "group": 1,
-          "perPerson": 3477,
-          "total": 3477
+          "perPerson": 3507,
+          "total": 3507
         },
         {
           "group": 2,
-          "perPerson": 2072,
-          "total": 4144
+          "perPerson": 2101,
+          "total": 4202
         },
         {
           "group": 3,
-          "perPerson": 1604,
-          "total": 4812
+          "perPerson": 1632,
+          "total": 4896
         },
         {
           "group": 4,
-          "perPerson": 1604,
-          "total": 6416
+          "perPerson": 1632,
+          "total": 6528
         },
         {
           "group": 5,
-          "perPerson": 1604,
-          "total": 8020
+          "perPerson": 1632,
+          "total": 8160
         },
         {
           "group": 6,
-          "perPerson": 1448,
-          "total": 8688
+          "perPerson": 1476,
+          "total": 8856
         },
         {
           "group": 7,
-          "perPerson": 1336,
-          "total": 9352
+          "perPerson": 1365,
+          "total": 9555
         },
         {
           "group": 8,
-          "perPerson": 1049,
-          "total": 8392
+          "perPerson": 1077,
+          "total": 8616
         },
         {
           "group": 9,
-          "perPerson": 1007,
-          "total": 9063
+          "perPerson": 1035,
+          "total": 9315
         },
         {
           "group": 10,
-          "perPerson": 1007,
-          "total": 10070
+          "perPerson": 1035,
+          "total": 10350
         }
       ],
       "i18n": {
@@ -2396,7 +2396,7 @@
         "August",
         "September"
       ],
-      "priceFrom": 1578,
+      "priceFrom": 1629,
       "currency": "USD",
       "image": "/assets/images/general/camel-pastures.webp",
       "gallery": [],
@@ -2409,58 +2409,58 @@
         "perDayBase": 108,
         "organizerMarkup": 0.3,
         "minBillableParticipants": 1,
-        "displayFromPrice": 1578
+        "displayFromPrice": 1629
       },
       "priceTable": [
         {
           "group": 1,
-          "perPerson": 5488,
-          "total": 5488
+          "perPerson": 5568,
+          "total": 5568
         },
         {
           "group": 2,
-          "perPerson": 3263,
-          "total": 6526
+          "perPerson": 3326,
+          "total": 6652
         },
         {
           "group": 3,
-          "perPerson": 2521,
-          "total": 7563
+          "perPerson": 2579,
+          "total": 7737
         },
         {
           "group": 4,
-          "perPerson": 2521,
-          "total": 10084
+          "perPerson": 2579,
+          "total": 10316
         },
         {
           "group": 5,
-          "perPerson": 2517,
-          "total": 12585
+          "perPerson": 2571,
+          "total": 12855
         },
         {
           "group": 6,
-          "perPerson": 2270,
-          "total": 13620
+          "perPerson": 2323,
+          "total": 13938
         },
         {
           "group": 7,
-          "perPerson": 2094,
-          "total": 14658
+          "perPerson": 2146,
+          "total": 15022
         },
         {
           "group": 8,
-          "perPerson": 1646,
-          "total": 13168
+          "perPerson": 1697,
+          "total": 13576
         },
         {
           "group": 9,
-          "perPerson": 1578,
-          "total": 14202
+          "perPerson": 1629,
+          "total": 14661
         },
         {
           "group": 10,
-          "perPerson": 1578,
-          "total": 15780
+          "perPerson": 1629,
+          "total": 16290
         }
       ],
       "i18n": {
@@ -3530,7 +3530,7 @@
         "August",
         "September"
       ],
-      "priceFrom": 377,
+      "priceFrom": 383,
       "currency": "USD",
       "image": "/assets/images/destinations/kel-suu-valley.jpg",
       "gallery": [],
@@ -3542,7 +3542,7 @@
         "perDayBase": 100,
         "organizerMarkup": 0.3,
         "minBillableParticipants": 4,
-        "displayFromPrice": 377
+        "displayFromPrice": 383
       },
       "i18n": {
         "en": {
@@ -3645,53 +3645,53 @@
       "priceTable": [
         {
           "group": 1,
-          "perPerson": 1236,
-          "total": 1236
+          "perPerson": 1243,
+          "total": 1243
         },
         {
           "group": 2,
-          "perPerson": 746,
-          "total": 1492
+          "perPerson": 753,
+          "total": 1506
         },
         {
           "group": 3,
-          "perPerson": 583,
-          "total": 1749
+          "perPerson": 589,
+          "total": 1767
         },
         {
           "group": 4,
-          "perPerson": 583,
-          "total": 2332
+          "perPerson": 589,
+          "total": 2356
         },
         {
           "group": 5,
-          "perPerson": 583,
-          "total": 2915
+          "perPerson": 589,
+          "total": 2945
         },
         {
           "group": 6,
-          "perPerson": 536,
-          "total": 3216
+          "perPerson": 542,
+          "total": 3252
         },
         {
           "group": 7,
-          "perPerson": 496,
-          "total": 3472
+          "perPerson": 502,
+          "total": 3514
         },
         {
           "group": 8,
-          "perPerson": 392,
-          "total": 3136
+          "perPerson": 398,
+          "total": 3184
         },
         {
           "group": 9,
-          "perPerson": 377,
-          "total": 3393
+          "perPerson": 383,
+          "total": 3447
         },
         {
           "group": 10,
-          "perPerson": 377,
-          "total": 3770
+          "perPerson": 383,
+          "total": 3830
         }
       ]
     },
@@ -3853,7 +3853,7 @@
         "August",
         "September"
       ],
-      "priceFrom": 673,
+      "priceFrom": 679,
       "currency": "USD",
       "image": "/assets/images/tours/suusamyr-kyzyl-oy-son-kul-horse/suusamyr.jpg",
       "gallery": [],
@@ -3865,7 +3865,7 @@
         "perDayBase": 100,
         "organizerMarkup": 0.3,
         "minBillableParticipants": 4,
-        "displayFromPrice": 673
+        "displayFromPrice": 679
       },
       "i18n": {
         "en": {
@@ -4097,53 +4097,53 @@
       "priceTable": [
         {
           "group": 1,
-          "perPerson": 2100,
-          "total": 2100
+          "perPerson": 2104,
+          "total": 2104
         },
         {
           "group": 2,
-          "perPerson": 1245,
-          "total": 2490
+          "perPerson": 1250,
+          "total": 2500
         },
         {
           "group": 3,
-          "perPerson": 960,
-          "total": 2880
+          "perPerson": 965,
+          "total": 2895
         },
         {
           "group": 4,
-          "perPerson": 936,
-          "total": 3744
+          "perPerson": 941,
+          "total": 3764
         },
         {
           "group": 5,
-          "perPerson": 842,
-          "total": 4210
+          "perPerson": 847,
+          "total": 4235
         },
         {
           "group": 6,
-          "perPerson": 842,
-          "total": 5052
+          "perPerson": 847,
+          "total": 5082
         },
         {
           "group": 7,
-          "perPerson": 799,
-          "total": 5593
+          "perPerson": 804,
+          "total": 5628
         },
         {
           "group": 8,
-          "perPerson": 699,
-          "total": 5592
+          "perPerson": 704,
+          "total": 5632
         },
         {
           "group": 9,
-          "perPerson": 673,
-          "total": 6057
+          "perPerson": 679,
+          "total": 6111
         },
         {
           "group": 10,
-          "perPerson": 673,
-          "total": 6730
+          "perPerson": 679,
+          "total": 6790
         }
       ]
     },
@@ -4169,7 +4169,7 @@
         "August",
         "September"
       ],
-      "priceFrom": 710,
+      "priceFrom": 713,
       "currency": "USD",
       "image": "/assets/images/tours/tash-rabat-arpa-aksay-kelsuu-4x4/mount1.jpg",
       "gallery": [],
@@ -4181,7 +4181,7 @@
         "perDayBase": 100,
         "organizerMarkup": 0.3,
         "minBillableParticipants": 4,
-        "displayFromPrice": 710
+        "displayFromPrice": 713
       },
       "i18n": {
         "en": {
@@ -4290,53 +4290,53 @@
       "priceTable": [
         {
           "group": 1,
-          "perPerson": 2611,
-          "total": 2611
+          "perPerson": 2614,
+          "total": 2614
         },
         {
           "group": 2,
-          "perPerson": 1467,
-          "total": 2934
+          "perPerson": 1470,
+          "total": 2940
         },
         {
           "group": 3,
-          "perPerson": 1086,
-          "total": 3258
+          "perPerson": 1089,
+          "total": 3267
         },
         {
           "group": 4,
-          "perPerson": 980,
-          "total": 3920
+          "perPerson": 984,
+          "total": 3936
         },
         {
           "group": 5,
-          "perPerson": 849,
-          "total": 4245
+          "perPerson": 852,
+          "total": 4260
         },
         {
           "group": 6,
-          "perPerson": 849,
-          "total": 5094
+          "perPerson": 852,
+          "total": 5112
         },
         {
           "group": 7,
-          "perPerson": 849,
-          "total": 5943
+          "perPerson": 852,
+          "total": 5964
         },
         {
           "group": 8,
-          "perPerson": 758,
-          "total": 6064
+          "perPerson": 762,
+          "total": 6096
         },
         {
           "group": 9,
-          "perPerson": 710,
-          "total": 6390
+          "perPerson": 713,
+          "total": 6417
         },
         {
           "group": 10,
-          "perPerson": 710,
-          "total": 7100
+          "perPerson": 713,
+          "total": 7130
         }
       ]
     },
@@ -4362,7 +4362,7 @@
         "August",
         "September"
       ],
-      "priceFrom": 436,
+      "priceFrom": 440,
       "currency": "USD",
       "image": "/assets/images/tours/tash-rabat-arpa-aksay-kelsuu-4x4/mount1.jpg",
       "gallery": [],
@@ -4374,7 +4374,7 @@
         "perDayBase": 100,
         "organizerMarkup": 0.3,
         "minBillableParticipants": 4,
-        "displayFromPrice": 436
+        "displayFromPrice": 440
       },
       "i18n": {
         "en": {
@@ -4495,53 +4495,53 @@
       "priceTable": [
         {
           "group": 1,
-          "perPerson": 1548,
-          "total": 1548
+          "perPerson": 1551,
+          "total": 1551
         },
         {
           "group": 2,
-          "perPerson": 880,
-          "total": 1760
+          "perPerson": 884,
+          "total": 1768
         },
         {
           "group": 3,
-          "perPerson": 658,
-          "total": 1974
+          "perPerson": 661,
+          "total": 1983
         },
         {
           "group": 4,
-          "perPerson": 591,
-          "total": 2364
+          "perPerson": 594,
+          "total": 2376
         },
         {
           "group": 5,
-          "perPerson": 515,
-          "total": 2575
+          "perPerson": 519,
+          "total": 2595
         },
         {
           "group": 6,
-          "perPerson": 515,
-          "total": 3090
+          "perPerson": 519,
+          "total": 3114
         },
         {
           "group": 7,
-          "perPerson": 515,
-          "total": 3605
+          "perPerson": 519,
+          "total": 3633
         },
         {
           "group": 8,
-          "perPerson": 464,
-          "total": 3712
+          "perPerson": 468,
+          "total": 3744
         },
         {
           "group": 9,
-          "perPerson": 436,
-          "total": 3924
+          "perPerson": 440,
+          "total": 3960
         },
         {
           "group": 10,
-          "perPerson": 436,
-          "total": 4360
+          "perPerson": 440,
+          "total": 4400
         }
       ]
     },
