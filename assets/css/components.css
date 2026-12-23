@@ -350,6 +350,14 @@
 .breadcrumbs a:hover { color: var(--color-accent-2-dark); }
 .breadcrumbs__sep { color: var(--color-border); }
 .breadcrumbs__current { color: var(--color-ink); font-weight: 600; }
+.breadcrumbs--left { max-width: none; margin: 0 0 4px; }
+.breadcrumbs--light { max-width: none; margin: 0; color: rgba(255,255,255,.8); text-shadow: 0 1px 6px rgba(0,0,0,.45); }
+.breadcrumbs--light a { color: rgba(255,255,255,.85); }
+.breadcrumbs--light a:hover { color: var(--color-gold); }
+.breadcrumbs--light .breadcrumbs__sep { color: rgba(255,255,255,.5); }
+.breadcrumbs--light .breadcrumbs__current { color: #fff; font-weight: 600; }
+.breadcrumbs__current { min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.info-docs { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 12px; }
 
 /* Article body (blog detail) */
 .article-body { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
@@ -614,6 +622,17 @@
 }
 .site-footer__bottom a { color: inherit; }
 .site-footer__legal { display: flex; gap: 16px; }
+.site-footer__payments { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.site-footer__company { font-size: 12px; line-height: 1.6; color: rgba(244,240,232,.55); padding-top: 12px; }
+.payment-logos { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.payment-logos img { height: 36px; width: auto; background: #fff; border-radius: 4px; padding: 3px 6px; }
+.payment-logos__badge { display: inline-block; padding: 3px 10px; border: 1px solid currentColor; border-radius: 4px; font-weight: 700; font-size: 12px; letter-spacing: .03em; }
+.legal-body p, .legal-body li { font-size: 16px; line-height: 1.7; }
+.legal-body h1 { margin: 0; }
+.legal-body ul, .legal-body ol { list-style: disc outside; padding-left: 24px; }
+.legal-body ol { list-style: decimal outside; }
+.legal-body p a, .legal-body li a { text-decoration: underline; }
+.legal-body__related { font-size: 14px !important; padding-top: 16px; border-top: 1px solid var(--color-border, #e5e0d5); }
 
 /* ==========================================================================
    Layout grids reused across sections

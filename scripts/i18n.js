@@ -12,8 +12,13 @@ const UI = {
       openMenu: 'Open menu',
       closeMenu: 'Close menu',
       explore: 'Explore',
-      terms: 'Terms',
-      privacy: 'Privacy',
+      terms: 'Public offer',
+      privacy: 'Privacy policy',
+      refund: 'Cancellation & refunds',
+      payment: 'Payment by card',
+      legalHeading: 'Documents',
+      weAccept: 'We accept',
+      companyLine: 'IE Kaparbekova Saikal Kaparbekovna (At-Bashy Tours) · INN 11306199501541 · 49 Abyl Oskonaliev St., Kazybek village, At-Bashy district, Naryn region, Kyrgyz Republic',
       bishkekLocation: 'Bishkek · At-Bashy, Kyrgyzstan',
       follow: 'Follow',
       viewTour: 'View tour',
@@ -129,7 +134,7 @@ const UI = {
     tourDetail: {
       factsDuration: 'Duration', factsLevel: 'Difficulty', factsSeason: 'Season', factsGroup: 'Group size',
       factsStartingPoint: 'Starting point', factsCost: 'Cost', factsComfort: 'Comfort level',
-      costFrom: function (symbol, price) { return 'from ' + symbol + price + ' / person'; },
+      costFrom: function (kgs, usd) { return 'from ' + kgs + ' som ($' + usd + ') / person'; },
       infoDuration: 'Duration', infoDifficulty: 'Difficulty', infoBestSeason: 'Best season', infoStartingPoint: 'Starting point', infoGroupSize: 'Group size', infoFormat: 'Format',
       peopleUnit: 'people',
       dayLabel: 'Day',
@@ -148,8 +153,8 @@ const UI = {
       notIncludedHeading: "What's Not Included",
       photosHeading: 'Photos from the Route',
       priceTableHeading: 'Price per person by group size',
-      priceTableGroup: 'Group size', priceTablePerPerson: 'Per person, USD', priceTableTotal: 'Per person, ≈ KGS',
-      priceTableNote: "All-inclusive price per person — see what's included. Prices in USD; the som amounts are approximate (87.45 KGS per USD). You can also pay in som at the exchange rate on the day of payment.",
+      priceTableGroup: 'Group size', priceTablePerPerson: 'Per person, som', priceTableTotal: 'Per person, USD',
+      priceTableNote: function (rate) { return "All-inclusive price per person — see what's included. Prices in Kyrgyz som and US dollars (" + rate + ' som per USD). Card payments are made in som.'; },
       priceOnRequest: 'Price on request',
       travellersLabel: function (n) { return n + (n === 1 ? ' traveller' : ' travellers'); },
       accommodationHeading: 'Accommodation',
@@ -170,7 +175,7 @@ const UI = {
       checkAvailabilityBtn: 'Check Availability on WhatsApp',
       accommodationAlt: function (title) { return 'Accommodation on the ' + title + ' route'; },
       transportAlt: function (title) { return 'Transport on the ' + title + ' route'; },
-      pageDescription: function (desc, durLabel, price) { return desc.slice(0, 140) + ' ' + durLabel + ' days' + (price != null ? ', from $' + price + ' pp' : '') + '. Book on WhatsApp.'; }
+      pageDescription: function (desc, durLabel, price, kgs) { return desc.slice(0, 140) + ' ' + durLabel + (price != null ? ', from ' + kgs + ' som ($' + price + ') pp' : '') + '. Book on WhatsApp.'; }
     },
     destinationsIndex: {
       heroTitle: 'Destinations',
@@ -218,12 +223,12 @@ const UI = {
         ['altitude', 'Altitude & Weather', 'Many routes run between 2,000 and 4,000 m. Drink water, go slowly on the first day and tell your guide if you feel unwell.', []],
         ['riding', 'Horse Riding Experience', 'Beginners are welcome. We match horses to riders and start with shorter distances.', []],
         ['safety', 'Safety', 'Our guides carry a first-aid kit and know the routes. Some areas have no signal; the guide keeps in touch with the base where possible.', []],
-        ['payment', 'Payment & Cancellation', 'Deposit to confirm the booking, balance in cash on arrival or by bank transfer.', ['Payment in USD or KGS', 'Cancellation terms sent with your booking', 'Weather changes: route adjusted on the spot']],
+        ['payment', 'Payment, Cancellation & Documents', 'A 25% deposit confirms the booking. The balance is paid 30 days before the tour or in cash on day 1. Prices are in Kyrgyz som and US dollars.', ['By card (Visa, Mastercard, Elcart) via a payment link, by bank transfer or in cash', 'Cancel 50+ days before: full deposit back; 30–49 days: 50% of the deposit; under 30 days: deposit not refunded', 'If we cancel for weather or safety: full refund or new dates', 'Refunds are paid within 14 days']],
         ['responsible', 'Responsible Travel', 'We work with local families in At-Bashy and Naryn, use local horses and camps, and take all rubbish back from the mountains.', []]
       ],
       faqMore: [
         { q: 'How do I book?', a: 'Send us your dates and group size on WhatsApp. We confirm availability and send the itinerary and payment details.' },
-        { q: 'Do I need a permit for Kel-Suu?', a: 'Yes, Kel-Suu is in the border zone. We arrange the permit; send us your passport details at least two weeks before the trip.' },
+        { q: 'Do I need a permit for Kel-Suu?', a: 'Yes, Kel-Suu is in the border zone. We arrange the permit; send us a clear copy of your passport at least 20 days before the trip.' },
         { q: 'Can you pick me up in Bishkek?', a: 'Yes, transfers from Bishkek to At-Bashy and back are part of our tours.' },
         { q: 'Is there mobile signal on the route?', a: 'In villages, yes. On the high pastures and at Kel-Suu it is usually weak.' }
       ],
@@ -281,8 +286,13 @@ const UI = {
       openMenu: 'Открыть меню',
       closeMenu: 'Закрыть меню',
       explore: 'Навигация',
-      terms: 'Условия',
-      privacy: 'Конфиденциальность',
+      terms: 'Публичная оферта',
+      privacy: 'Политика конфиденциальности',
+      refund: 'Отмена и возврат',
+      payment: 'Оплата картой',
+      legalHeading: 'Документы',
+      weAccept: 'Принимаем к оплате',
+      companyLine: 'ИП Капарбекова Сайкал Капарбековна (At-Bashy Tours) · ИНН 11306199501541 · Кыргызская Республика, Нарынская обл., Ат-Башинский р-н, с. Казыбек, ул. Абыла Осконалиева, 49',
       bishkekLocation: 'Бишкек · Ат-Баши, Кыргызстан',
       follow: 'Мы в соцсетях',
       viewTour: 'Подробнее',
@@ -401,7 +411,7 @@ const UI = {
     tourDetail: {
       factsDuration: 'Длительность', factsLevel: 'Сложность', factsSeason: 'Сезон', factsGroup: 'Размер группы',
       factsStartingPoint: 'Точка старта', factsCost: 'Стоимость', factsComfort: 'Уровень комфорта',
-      costFrom: function (symbol, price) { return 'от ' + symbol + price + ' / чел'; },
+      costFrom: function (kgs, usd) { return 'от ' + kgs + ' сом ($' + usd + ') / чел'; },
       infoDuration: 'Длительность', infoDifficulty: 'Сложность', infoBestSeason: 'Лучший сезон', infoStartingPoint: 'Точка старта', infoGroupSize: 'Размер группы', infoFormat: 'Формат',
       peopleUnit: 'человек',
       dayLabel: 'День',
@@ -420,8 +430,8 @@ const UI = {
       notIncludedHeading: 'Что не включено',
       photosHeading: 'Фото с маршрута',
       priceTableHeading: 'Цена за человека в зависимости от размера группы',
-      priceTableGroup: 'Размер группы', priceTablePerPerson: 'За человека, USD', priceTableTotal: 'За человека, ≈ сом',
-      priceTableNote: 'Цена «всё включено» за человека — см. раздел «Что включено». Цены в USD, суммы в сомах примерные (87,45 сома за доллар). Можно оплатить в сомах по курсу на день оплаты.',
+      priceTableGroup: 'Размер группы', priceTablePerPerson: 'За человека, сом', priceTableTotal: 'За человека, USD',
+      priceTableNote: function (rate) { return 'Цена «всё включено» за человека — см. раздел «Что включено». Цены в сомах и долларах США (' + rate + ' сома за доллар). Оплата картой проводится в сомах.'; },
       priceOnRequest: 'Цена по запросу',
       travellersLabel: function (n) { return n + ' ' + (n % 10 >= 2 && n % 10 <= 4 && (n < 12 || n > 14) ? 'человека' : 'человек'); },
       accommodationHeading: 'Проживание',
@@ -442,7 +452,7 @@ const UI = {
       checkAvailabilityBtn: 'Узнать о наличии в WhatsApp',
       accommodationAlt: function (title) { return 'Проживание на маршруте «' + title + '»'; },
       transportAlt: function (title) { return 'Транспорт на маршруте «' + title + '»'; },
-      pageDescription: function (desc, durLabel, price) { return desc.slice(0, 140) + ' ' + durLabel + ' дней' + (price != null ? ', от $' + price + ' с человека' : '') + '. Бронирование в WhatsApp.'; }
+      pageDescription: function (desc, durLabel, price, kgs) { return desc.slice(0, 140) + ' ' + durLabel + (price != null ? ', от ' + kgs + ' сом ($' + price + ') с человека' : '') + '. Бронирование в WhatsApp.'; }
     },
     destinationsIndex: {
       heroTitle: 'Направления',
@@ -490,12 +500,12 @@ const UI = {
         ['altitude', 'Высота и погода', 'Многие маршруты проходят на высоте от 2000 до 4000 м. Пейте больше воды, не торопитесь в первый день и сообщите гиду, если почувствуете себя плохо.', []],
         ['riding', 'Опыт верховой езды', 'Новичкам рады. Мы подбираем лошадей под всадников и начинаем с коротких дистанций.', []],
         ['safety', 'Безопасность', 'Наши гиды берут с собой аптечку и знают маршруты. В некоторых местах нет связи; гид поддерживает контакт с базой, когда это возможно.', []],
-        ['payment', 'Оплата и отмена', 'Депозит для подтверждения брони, остаток — наличными по прибытии или банковским переводом.', ['Оплата в USD или KGS', 'Условия отмены высылаются вместе с бронью', 'Изменения погоды: маршрут корректируется на месте']],
+        ['payment', 'Оплата, отмена и документы', 'Депозит 25% подтверждает бронирование. Остаток оплачивается за 30 дней до тура или наличными в первый день. Цены указаны в сомах и долларах США.', ['Картой (Visa, Mastercard, Элкарт) по ссылке на оплату, банковским переводом или наличными', 'Отмена за 50+ дней — депозит возвращается полностью; за 30–49 дней — 50% депозита; менее чем за 30 дней — депозит не возвращается', 'Если тур отменяем мы из-за погоды или безопасности — полный возврат или новые даты', 'Возврат выплачивается в течение 14 дней']],
         ['responsible', 'Ответственный туризм', 'Мы работаем с местными семьями в Ат-Баши и Нарыне, используем местных лошадей и лагеря и забираем весь мусор из гор.', []]
       ],
       faqMore: [
         { q: 'Как забронировать?', a: 'Пришлите нам даты и размер группы в WhatsApp. Мы подтвердим наличие мест и вышлем маршрут и детали оплаты.' },
-        { q: 'Нужен ли пропуск для Кёль-Суу?', a: 'Да, Кёль-Суу находится в приграничной зоне. Мы оформляем пропуск — пришлите данные паспорта минимум за две недели до поездки.' },
+        { q: 'Нужен ли пропуск для Кёль-Суу?', a: 'Да, Кёль-Суу находится в приграничной зоне. Мы оформляем пропуск — пришлите данные паспорта минимум за 20 дней до поездки.' },
         { q: 'Можете забрать меня в Бишкеке?', a: 'Да, трансферы из Бишкека в Ат-Баши и обратно включены в наши туры.' },
         { q: 'Есть ли сотовая связь на маршруте?', a: 'В сёлах — да. На высокогорных пастбищах и у Кёль-Суу сигнал обычно слабый.' }
       ],
@@ -553,8 +563,13 @@ const UI = {
       openMenu: 'Менюду ачуу',
       closeMenu: 'Менюду жабуу',
       explore: 'Багыттар',
-      terms: 'Шарттар',
-      privacy: 'Купуялуулук',
+      terms: 'Ачык оферта',
+      privacy: 'Купуялуулук саясаты',
+      refund: 'Жокко чыгаруу жана кайтаруу',
+      payment: 'Карта менен төлөө',
+      legalHeading: 'Документтер',
+      weAccept: 'Төлөмгө кабыл алабыз',
+      companyLine: 'ЖИ Капарбекова Сайкал Капарбековна (At-Bashy Tours) · ИНН 11306199501541 · Кыргыз Республикасы, Нарын облусу, Ат-Башы району, Казыбек айылы, Абыл Осконалиев көч., 49',
       bishkekLocation: 'Бишкек · Ат-Башы, Кыргызстан',
       follow: 'Биз соц тармактарда',
       viewTour: 'Турду көрүү',
@@ -669,7 +684,7 @@ const UI = {
     tourDetail: {
       factsDuration: 'Узактыгы', factsLevel: 'Кыйынчылык деңгээли', factsSeason: 'Мезгил', factsGroup: 'Топтун өлчөмү',
       factsStartingPoint: 'Башталыш чекити', factsCost: 'Баасы', factsComfort: 'Ыңгайлуулук деңгээли',
-      costFrom: function (symbol, price) { return symbol + price + 'дан — адам үчүн'; },
+      costFrom: function (kgs, usd) { return kgs + ' сомдон ($' + usd + ') — адам үчүн'; },
       infoDuration: 'Узактыгы', infoDifficulty: 'Кыйынчылык деңгээли', infoBestSeason: 'Эң жакшы мезгил', infoStartingPoint: 'Башталыш чекити', infoGroupSize: 'Топтун өлчөмү', infoFormat: 'Формат',
       peopleUnit: 'адам',
       dayLabel: 'Күн',
@@ -688,8 +703,8 @@ const UI = {
       notIncludedHeading: 'Эмне кирбейт',
       photosHeading: 'Маршруттун сүрөттөрү',
       priceTableHeading: 'Топтун өлчөмүнө жараша бир адамга баа',
-      priceTableGroup: 'Топтун өлчөмү', priceTablePerPerson: 'Бир адамга, USD', priceTableTotal: 'Бир адамга, ≈ сом',
-      priceTableNote: 'Бир адамга «баары кошулган» баа — «Эмне кирет» бөлүмүн караңыз. Баалар USD менен, сомдогу суммалар болжолдуу (1 долларга 87,45 сом). Төлөм күнүндөгү курс боюнча сом менен төлөөгө да болот.',
+      priceTableGroup: 'Топтун өлчөмү', priceTablePerPerson: 'Бир адамга, сом', priceTableTotal: 'Бир адамга, USD',
+      priceTableNote: function (rate) { return 'Бир адамга «баары кошулган» баа — «Эмне кирет» бөлүмүн караңыз. Баалар сом жана АКШ доллары менен (1 долларга ' + rate + ' сом). Карта менен төлөм сом менен жүргүзүлөт.'; },
       priceOnRequest: 'Баасы суроо боюнча',
       travellersLabel: function (n) { return n + ' саякатчы'; },
       accommodationHeading: 'Жашоо',
@@ -710,7 +725,7 @@ const UI = {
       checkAvailabilityBtn: 'WhatsAppтан орунду текшерүү',
       accommodationAlt: function (title) { return '«' + title + '» маршрутундагы жашоо'; },
       transportAlt: function (title) { return '«' + title + '» маршрутундагы транспорт'; },
-      pageDescription: function (desc, durLabel, price) { return desc.slice(0, 140) + ' ' + durLabel + ' күн' + (price != null ? ', $' + price + 'дан' : '') + '. WhatsApp аркылуу брондоо.'; }
+      pageDescription: function (desc, durLabel, price, kgs) { return desc.slice(0, 140) + ' ' + durLabel + (price != null ? ', ' + kgs + ' сомдон ($' + price + ')' : '') + '. WhatsApp аркылуу брондоо.'; }
     },
     destinationsIndex: {
       heroTitle: 'Багыттар',
@@ -758,12 +773,12 @@ const UI = {
         ['altitude', 'Бийиктик жана аба ырайы', 'Көптөгөн маршруттар 2000ден 4000 метрге чейинки бийиктикте өтөт. Суу ичиңиз, биринчи күнү шашылбаңыз жана өзүңүздү жаман сезсеңиз гидиңизге айтыңыз.', []],
         ['riding', 'Ат минүү тажрыйбасы', 'Жаңы баштагандар кабыл алынат. Биз аттарды чабандестерге ылайыкташтырып, кыска аралыктан баштайбыз.', []],
         ['safety', 'Коопсуздук', 'Биздин гиддер дайыма дары-дармек алып жүрүшөт жана маршруттарды билишет. Кээ бир жерлерде байланыш жок; мүмкүн болушунча гид база менен байланышта болот.', []],
-        ['payment', 'Төлөм жана жокко чыгаруу', 'Брондоону тастыктоо үчүн депозит, калган сумма — келгенде накталай же банк аркылуу которуу менен.', ['USD же KGS менен төлөм', 'Жокко чыгаруу шарттары брондоо менен бирге жөнөтүлөт', 'Аба ырайынын өзгөрүшү: маршрут ошол жерде тууралайт']],
+        ['payment', 'Төлөм, жокко чыгаруу жана документтер', '25% депозит брондоону тастыктайт. Калган сумма турдан 30 күн мурун же биринчи күнү накталай төлөнөт. Баалар сом жана АКШ доллары менен көрсөтүлгөн.', ['Карта менен (Visa, Mastercard, Элкарт) төлөм шилтемеси аркылуу, банк которуусу же накталай', '50+ күн калганда жокко чыгарсаңыз — депозит толук кайтарылат; 30–49 күн — депозиттин 50%; 30 күндөн аз — депозит кайтарылбайт', 'Аба ырайы же коопсуздук үчүн биз жокко чыгарсак — толук кайтаруу же жаңы даталар', 'Акча 14 күндүн ичинде кайтарылат']],
         ['responsible', 'Жоопкерчиликтүү саякат', 'Биз Ат-Башы жана Нарындагы жергиликтүү үй-бүлөлөр менен иштейбиз, жергиликтүү аттарды жана лагерлерди колдонобуз жана тоолордон бардык таштандыны алып чыгабыз.', []]
       ],
       faqMore: [
         { q: 'Кантип брондойм?', a: 'Күндөрүңүздү жана топтун өлчөмүн WhatsApp аркылуу жибериңиз. Биз орундардын барын тастыктап, маршрут менен төлөм чоо-жайын жөнөтөбүз.' },
-        { q: 'Көл-Суу үчүн уруксат керекпи?', a: 'Ооба, Көл-Суу чек ара аймагында жайгашкан. Биз уруксатты даярдайбыз — паспорт маалыматыңызды сапардан кеминде эки жума мурун жибериңиз.' },
+        { q: 'Көл-Суу үчүн уруксат керекпи?', a: 'Ооба, Көл-Суу чек ара аймагында жайгашкан. Биз уруксатты даярдайбыз — паспорт маалыматыңызды сапардан кеминде 20 күн мурун жибериңиз.' },
         { q: 'Бишкектен алып кете аласыздарбы?', a: 'Ооба, Бишкектен Ат-Башыга жана артка трансферлер биздин турларга кирет.' },
         { q: 'Маршрутта уюлдук байланыш барбы?', a: 'Айылдарда — ооба. Бийик жайлоолордо жана Көл-Суудa сигнал адатта алсыз.' }
       ],

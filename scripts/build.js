@@ -80,6 +80,45 @@ function loadArticles() {
 }
 const ARTICLES = loadArticles();
 
+/* Legal pages required by the card acquirer (Freedom Pay): public offer,
+   privacy policy, cancellation & refunds, card payment. Text lives in
+   content/legal/<key>.<locale>.md; a locale without its own file falls back to
+   the Russian text. {{email}} and {{payment-logos}} are filled in at build time. */
+const LEGAL_PAGES = [
+  { key: 'offer', label: 'terms' },
+  { key: 'privacy', label: 'privacy' },
+  { key: 'refund', label: 'refund' },
+  { key: 'payment', label: 'payment' }
+];
+function loadLegalPage(key, locale) {
+  const dir = path.join(ROOT, 'content/legal');
+  let file = path.join(dir, key + '.' + locale + '.md');
+  if (!fs.existsSync(file)) file = path.join(dir, key + '.ru.md');
+  const parsed = matter(fs.readFileSync(file, 'utf8'));
+  return { title: parsed.data.title, description: parsed.data.description, content: parsed.content.trim() };
+}
+
+/* Card logos: assets/images/payment/<key>.(svg|png|webp|jpg). A brand with no
+   file is shown as a text badge. */
+const PAYMENT_BRANDS = [
+  { key: 'visa', name: 'Visa' },
+  { key: 'mastercard', name: 'Mastercard' },
+  { key: 'elcart', name: 'Элкарт / Elcart' }
+];
+function paymentLogosHtml() {
+  return '<div class="payment-logos">' + PAYMENT_BRANDS.map(function (b) {
+    const file = ['svg', 'png', 'webp', 'jpg'].map(function (ext) { return 'assets/images/payment/' + b.key + '.' + ext; })
+      .find(function (p) { return fs.existsSync(path.join(ROOT, p)); });
+    if (!file) return '<span class="payment-logos__badge">' + b.name + '</span>';
+    if (file.endsWith('.svg')) return '<img src="/' + file + '" alt="' + b.name + '" height="28">';
+    return img('/' + file, { sizes: '80px', alt: b.name });
+  }).join('') + '</div>';
+}
+/* Tour prices are kept in USD (from the price workbook); the som price is
+   derived from KGS_PER_USD and rounded to 100 som. */
+function usdToKgs(usd) { return Math.round(usd * KGS_PER_USD / 100) * 100; }
+function fmtKgs(usd) { return usdToKgs(usd).toLocaleString('en-US').replace(/,/g, ' '); }
+
 /* Per-tour photo folders: assets/images/tours/<slug>/
    - every jpg/png/webp in the folder becomes the tour's photo gallery (sorted by name)
    - cover.*  (if present) is used as the hero/card image, otherwise the first photo
@@ -212,6 +251,23 @@ function localePath(locale, urlPath) {
 /* ------------------------------------------------------------------ */
 /* Utilities */
 /* ------------------------------------------------------------------ */
+/* Breadcrumbs: items = [{ name, path }], the last one is the current page.
+   variant 'left' (light pages) or 'light' (over a hero photo). */
+function breadcrumbsHtml(locale, items, variant) {
+  const parts = items.map(function (it, i) {
+    return i === items.length - 1
+      ? '<span class="breadcrumbs__current" aria-current="page">' + it.name + '</span>'
+      : '<a href="' + localePath(locale, it.path) + '">' + it.name + '</a>';
+  });
+  return '<nav class="breadcrumbs breadcrumbs--' + variant + '" aria-label="Breadcrumb">' + parts.join('<span class="breadcrumbs__sep">/</span>') + '</nav>';
+}
+function breadcrumbLd(locale, items) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map(function (it, i) { return { '@type': 'ListItem', position: i + 1, name: it.name, item: SITE.url + localePath(locale, it.path) }; })
+  };
+}
 function waLink(message) {
   return 'https://wa.me/' + SITE.whatsapp + '?text=' + encodeURIComponent(message);
 }
@@ -257,7 +313,7 @@ function iconColor(name, color, size) {
 function renderHead(opts, locale) {
   const url = SITE.url + localePath(locale, opts.path);
   const ogImage = ogImageAbs(opts.image || '/assets/images/general/mountain-lake-yurts.webp');
-  const ld = opts.structuredData ? '\n<script type="application/ld+json">' + JSON.stringify(opts.structuredData) + '</script>' : '';
+  const ld = [].concat(opts.structuredData || []).map(function (d) { return '\n<script type="application/ld+json">' + JSON.stringify(d) + '</script>'; }).join('');
   const orgSchema = {
     '@context': 'https://schema.org',
     '@type': 'TravelAgency',
@@ -378,6 +434,10 @@ function renderFooter(locale) {
       <span style="color:rgba(244,240,232,.75)">${t(locale, 'common.bishkekLocation')}</span>
     </div>
     <div class="site-footer__col">
+      <span class="site-footer__heading">${t(locale, 'common.legalHeading')}</span>
+      ${LEGAL_PAGES.map(function (p) { return '<a href="' + localePath(locale, '/' + p.key + '/') + '">' + t(locale, 'common.' + p.label) + '</a>'; }).join('\n      ')}
+    </div>
+    <div class="site-footer__col">
       <span class="site-footer__heading">${t(locale, 'common.follow')}</span>
       <a href="https://instagram.com/${SITE.instagram}" target="_blank" rel="noopener">Instagram</a>
       <a href="https://${SITE.facebook}" target="_blank" rel="noopener">Facebook</a>
@@ -386,8 +446,9 @@ function renderFooter(locale) {
   </div>
   <div class="container site-footer__bottom">
     <span>&copy; ${new Date().getFullYear()} ${SITE.name}</span>
-    <span class="site-footer__legal"><a href="#">${t(locale, 'common.terms')}</a><a href="#">${t(locale, 'common.privacy')}</a></span>
+    <span class="site-footer__payments">${t(locale, 'common.weAccept')}: ${paymentLogosHtml()}</span>
   </div>
+  <div class="container site-footer__company">${t(locale, 'common.companyLine')}</div>
 </footer>
 <a href="#" data-wa-message="${attr(waMsg)}" target="_blank" rel="noopener" class="whatsapp-floating-btn" aria-label="${t(locale, 'common.chatOnWhatsapp')}">
   <svg viewBox="0 0 24 24" fill="#fff"><path d="${ICONS.whatsapp}"></path></svg>
@@ -690,6 +751,7 @@ ${h.testimonials.length ? `
 function buildToursIndex(locale) {
   const ti = UI[locale].toursIndex;
   const ACTIVITIES = ['All', 'Horse', '4x4', 'Hiking', 'Custom'];
+  const toursCrumbs = [{ name: t(locale, 'common.home'), path: '/' }, { name: t(locale, 'nav.tours'), path: '/tours/' }];
   const REGIONS = ['All', 'At-Bashy', 'Naryn', 'Kel-Suu', 'Song-Kul', 'Issyk-Kul', 'Chuy', 'Jalal-Abad', 'Osh'];
   const DURATIONS = ['All', '1-3', '4-6', '7-10', '11+'];
 
@@ -710,6 +772,7 @@ function buildToursIndex(locale) {
   const body = `
 <section class="section--tight section--white" style="padding-top:80px;padding-bottom:32px">
   <div class="container stack--sm">
+    ${breadcrumbsHtml(locale, toursCrumbs, 'left')}
     <h1 style="margin:0">${ti.heroTitle}</h1>
     <p style="margin:0;font-size:18px;color:var(--color-text-muted)">${ti.heroSubtitle}</p>
   </div>
@@ -796,10 +859,11 @@ function buildTourDetail(tour, index, locale) {
   const grp = groupLabel(locale, tour.groupSize.min, tour.groupSize.max);
   const currencySymbol = tour.currency === 'USD' ? '$' : tour.currency;
   const hasPrice = tour.priceFrom != null;
+  const crumbs = [{ name: t(locale, 'common.home'), path: '/' }, { name: t(locale, 'nav.tours'), path: '/tours/' }, { name: tt.title, path: '/tours/' + tour.slug + '/' }];
   const factsStripItems = [
     { icon: 'pin', label: td.factsStartingPoint, value: tt.startingPoint },
     { icon: 'calendar', label: td.factsDuration, value: dur },
-    { icon: 'price', label: td.factsCost, value: hasPrice ? td.costFrom(currencySymbol, tour.priceFrom) : td.priceOnRequest },
+    { icon: 'price', label: td.factsCost, value: hasPrice ? td.costFrom(fmtKgs(tour.priceFrom), tour.priceFrom) : td.priceOnRequest },
     { icon: 'activity', label: td.factsLevel, value: tt.difficulty },
     { icon: 'users', label: td.factsGroup, value: grp },
     { icon: 'armchair', label: td.factsComfort, value: tt.comfort }
@@ -838,8 +902,6 @@ function buildTourDetail(tour, index, locale) {
 
   /* Price per person by group size (tour.priceTable: [{ group, perPerson, total }]) */
   const fmtUsd = function (n) { return currencySymbol + Number(n).toLocaleString('en-US'); };
-  /* Approximate price in Kyrgyz som, rounded to 100 som (rate set in KGS_PER_USD). */
-  const fmtKgs = function (usd) { return (Math.round(usd * KGS_PER_USD / 100) * 100).toLocaleString('en-US').replace(/,/g, ' '); };
   const priceTableHtml = tour.priceTable && tour.priceTable.length ? `
 <section class="section section--white">
   <div class="container max-w-800 stack">
@@ -850,12 +912,12 @@ function buildTourDetail(tour, index, locale) {
         <thead><tr><th>${td.priceTableGroup}</th><th>${td.priceTablePerPerson}</th><th>${td.priceTableTotal}</th></tr></thead>
         <tbody>
           ${tour.priceTable.map(function (row) {
-            return '<tr><td>' + td.travellersLabel(row.group) + '</td><td>' + fmtUsd(row.perPerson) + '</td><td>' + fmtKgs(row.perPerson) + '</td></tr>';
+            return '<tr><td>' + td.travellersLabel(row.group) + '</td><td>' + fmtKgs(row.perPerson) + '</td><td>' + fmtUsd(row.perPerson) + '</td></tr>';
           }).join('\n          ')}
         </tbody>
       </table>
     </div>
-    <p class="text-center" style="margin:0;font-size:14px;color:var(--color-text-mute-2)">${td.priceTableNote}</p>
+    <p class="text-center" style="margin:0;font-size:14px;color:var(--color-text-mute-2)">${td.priceTableNote(String(KGS_PER_USD).replace('.', locale === 'en' ? '.' : ','))} <a href="${localePath(locale, '/payment/')}">${t(locale, 'common.payment')}</a> · <a href="${localePath(locale, '/refund/')}">${t(locale, 'common.refund')}</a></p>
   </div>
 </section>` : '';
 
@@ -865,6 +927,7 @@ function buildTourDetail(tour, index, locale) {
   <div class="hero-detail__scrim"></div>
   <div class="hero-detail__content">
     <div class="container">
+      ${breadcrumbsHtml(locale, crumbs, 'light')}
       <span class="hero-detail__badge">${regionLabel(locale, tour.region[0])}</span>
       <h1>${tt.title}</h1>
     </div>
@@ -1022,10 +1085,10 @@ ${tour.photos && tour.photos.length ? `
   layout({
     path: '/tours/' + tour.slug + '/',
     title: tt.title,
-    description: td.pageDescription(tt.description, durationLabel(locale, tour.durationMin, tour.durationMax), tour.priceFrom),
+    description: td.pageDescription(tt.description, durationLabel(locale, tour.durationMin, tour.durationMax), tour.priceFrom, tour.priceFrom != null ? fmtKgs(tour.priceFrom) : ''),
     image: tour.image,
     activeHref: '/tours/',
-    structuredData: structuredData,
+    structuredData: [structuredData, breadcrumbLd(locale, crumbs)],
     body: body
   }, locale);
 }
@@ -1215,7 +1278,10 @@ function buildPracticalInfo(locale) {
   const navLinks = p.sections.map(function (s) { return '<a href="#info-' + s[0] + '">' + s[1] + '</a>'; }).join('\n    ');
   const sections = p.sections.map(function (s) {
     const bullets = s[3].length ? '<div class="stack--sm">' + s[3].map(function (b) { return '<div class="info-section__bullet"><span class="dot">&bull;</span>' + b + '</div>'; }).join('\n') + '</div>' : '';
-    return `<div class="info-section" id="info-${s[0]}"><h2>${s[1]}</h2><p>${s[2]}</p>${bullets}</div>`;
+    const docs = s[0] === 'payment'
+      ? '<div class="info-docs">' + LEGAL_PAGES.map(function (lp) { return '<a href="' + localePath(locale, '/' + lp.key + '/') + '" class="btn btn--outline btn--sm">' + t(locale, 'common.' + lp.label) + '</a>'; }).join('') + '</div>' + paymentLogosHtml()
+      : '';
+    return `<div class="info-section" id="info-${s[0]}"><h2>${s[1]}</h2><p>${s[2]}</p>${bullets}${docs}</div>`;
   }).join('\n    ');
 
   const allFaq = UI[locale].home.faqHome.concat(p.faqMore);
@@ -1376,6 +1442,46 @@ ${relatedTours.length ? `
 /* ------------------------------------------------------------------ */
 /* Page: Contact
 /* ------------------------------------------------------------------ */
+/* ------------------------------------------------------------------ */
+/* Pages: legal documents (offer, privacy, refund, payment) */
+/* ------------------------------------------------------------------ */
+function buildLegalPage(page, locale) {
+  const doc = loadLegalPage(page.key, locale);
+  const md = doc.content
+    .replace(/\{\{email\}\}/g, SITE.email)
+    .replace(/\{\{payment-logos\}\}/g, paymentLogosHtml());
+  /* Site-relative links in the Markdown point at the English pages; send them to this locale. */
+  const html = marked.parse(md, { breaks: true })
+    .replace(/href="(\/[^"]*)"/g, function (m, p) { return 'href="' + localePath(locale, p) + '"'; })
+    .replace(/<table>/g, '<div class="price-table-wrap"><table class="price-table">').replace(/<\/table>/g, '</table></div>');
+  const others = LEGAL_PAGES.filter(function (p) { return p.key !== page.key; })
+    .map(function (p) { return '<a href="' + localePath(locale, '/' + p.key + '/') + '">' + t(locale, 'common.' + p.label) + '</a>'; }).join(' · ');
+
+  const body = `
+<section class="section--white" style="padding-top:80px;padding-bottom:var(--section-pad)">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="${localePath(locale, '/')}">${t(locale, 'common.home')}</a>
+      <span class="breadcrumbs__sep">/</span>
+      <span>${doc.title}</span>
+    </nav>
+    <div class="article-body legal-body">
+      <h1>${doc.title}</h1>
+      ${html}
+      <p class="legal-body__related">${others}</p>
+    </div>
+  </div>
+</section>`;
+
+  layout({
+    path: '/' + page.key + '/',
+    title: doc.title,
+    description: doc.description,
+    image: '/assets/images/general/pexels-liuguangxi-12836297.jpg',
+    body: body
+  }, locale);
+}
+
 function buildContact(locale) {
   const c = UI[locale].contact;
   const contacts = [
@@ -1436,6 +1542,7 @@ function buildRedirects(locale) {
 /* ------------------------------------------------------------------ */
 function buildSitemapAndRobots() {
   const urlPaths = ['/', '/tours/', '/destinations/', '/about/', '/practical-info/', '/blog/', '/contact/']
+    .concat(LEGAL_PAGES.map(function (p) { return '/' + p.key + '/'; }))
     .concat(TOURS.map(function (t_) { return '/tours/' + t_.slug + '/'; }))
     .concat(DESTINATIONS.map(function (d) { return '/destinations/' + d.slug + '/'; }))
     .concat(ARTICLES.map(function (a) { return '/blog/' + a.slug + '/'; }));
@@ -1532,6 +1639,7 @@ async function main() {
     buildBlogIndex(locale);
     ARTICLES.forEach(function (article) { buildArticleDetail(article, locale); });
     buildContact(locale);
+    LEGAL_PAGES.forEach(function (page) { buildLegalPage(page, locale); });
   });
   buildSitemapAndRobots();
   console.log('\nBuild complete:', TOURS.length, 'tours,', DESTINATIONS.length, 'destinations,', ARTICLES.length, 'articles,', LOCALES.length, 'locales, in', ((Date.now() - started) / 1000).toFixed(1) + 's');

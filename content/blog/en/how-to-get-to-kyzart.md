@@ -36,7 +36,7 @@ You can order a Yandex Taxi from Bishkek:
 
 ## 4. Share a ride with other travelers
 
-Plenty of travelers head to Song-Kul every summer. Look for travel companions in Facebook groups for travelers in Kyrgyzstan or on [NomadTable](https://nomadtable.com), then share a taxi or a rented car to split the cost.
+Plenty of travelers head to Song-Kul every summer. Look for travel companions in Facebook groups for travelers in Kyrgyzstan or on NomadTable, then share a taxi or a rented car to split the cost.
 
 ## Need help?
 
