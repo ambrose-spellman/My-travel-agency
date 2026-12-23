@@ -117,7 +117,7 @@
           ],
           "notIncluded": [
             "Riding clothes and boots",
-            "Cultural programme in Naryn (13,100 som ($150) per group)",
+            "Cultural programme in Naryn (price on request)",
             "Tips"
           ],
           "accommodation": "Six nights in tents by the rivers, two nights in a yurt / homestay",
@@ -217,7 +217,7 @@
           ],
           "notIncluded": [
             "Одежда и обувь для верховой езды",
-            "Культурная программа в Нарыне (13 100 сом ($150) за группу)",
+            "Культурная программа в Нарыне (цена по запросу)",
             "Чаевые"
           ],
           "accommodation": "Шесть ночей в палатках у рек, две ночи в юрте / у семьи",
@@ -317,7 +317,7 @@
           ],
           "notIncluded": [
             "Ат минүүгө кийим жана өтүк",
-            "Нарындагы маданий программа (топко 13 100 сом ($150))",
+            "Нарындагы маданий программа (баасы суроо боюнча)",
             "Чай акы"
           ],
           "accommodation": "Дарыя жээгинде чатырда алты түн, боз үйдө / үй-бүлөдө эки түн",
@@ -476,7 +476,7 @@
             {
               "day": 6,
               "title": "Back to Naryn",
-              "description": "Breakfast and a drive of about 6 hours back to Naryn, with lunch on the way. The tour ends in Naryn. Optional: an eagle hunter show in Naryn, 13,100 som ($150) per group, not included in the tour price."
+              "description": "Breakfast and a drive of about 6 hours back to Naryn, with lunch on the way. The tour ends in Naryn. Optional: an eagle hunter show in Naryn, not included in the tour price; the price depends on the region and the tour schedule, ask us."
             }
           ],
           "included": [
@@ -491,7 +491,7 @@
           ],
           "notIncluded": [
             "Riding clothes and boots",
-            "Eagle hunter show in Naryn (13,100 som ($150) per group)",
+            "Eagle hunter show in Naryn (price on request)",
             "Alcohol",
             "Tips"
           ],
@@ -503,7 +503,7 @@
           "faq": [
             {
               "question": "Can we add an eagle hunter show?",
-              "answer": "Yes. On the last day in Naryn you can watch an eagle hunter show: 13,100 som ($150) per group, not included in the tour price."
+              "answer": "Yes. On the last day in Naryn you can watch an eagle hunter show. It is not included in the tour price: the price depends on the region and the tour schedule, so we quote it on request."
             },
             {
               "question": "Do I need a permit for Kel-Suu?",
@@ -561,7 +561,7 @@
             {
               "day": 6,
               "title": "Возвращение в Нарын",
-              "description": "Завтрак и около 6 часов дороги обратно в Нарын, обед в пути. Окончание тура в Нарыне. По желанию — шоу беркутчи в Нарыне: 13 100 сом ($150) за группу, в стоимость тура не входит."
+              "description": "Завтрак и около 6 часов дороги обратно в Нарын, обед в пути. Окончание тура в Нарыне. По желанию — шоу беркутчи в Нарыне, в стоимость тура не входит; цена зависит от региона и графика тура, уточняйте у нас."
             }
           ],
           "included": [
@@ -576,7 +576,7 @@
           ],
           "notIncluded": [
             "Одежда и обувь для верховой езды",
-            "Шоу беркутчи в Нарыне (13 100 сом ($150) за группу)",
+            "Шоу беркутчи в Нарыне (цена по запросу)",
             "Алкоголь",
             "Чаевые"
           ],
@@ -588,7 +588,7 @@
           "faq": [
             {
               "question": "Можно добавить шоу беркутчи?",
-              "answer": "Да. В последний день в Нарыне можно посмотреть шоу беркутчи: 13 100 сом ($150) за группу, в стоимость тура не входит."
+              "answer": "Да. В последний день в Нарыне можно посмотреть шоу беркутчи. В стоимость тура оно не входит: цена зависит от региона и графика тура, поэтому мы называем её по запросу."
             },
             {
               "question": "Нужен ли погранпропуск для Кёль-Суу?",
@@ -646,7 +646,7 @@
             {
               "day": 6,
               "title": "Нарынга кайтуу",
-              "description": "Эртең мененки тамак жана Нарынга 6 саатка жакын жол, жолдо түшкү тамак. Тур Нарында аяктайт. Каалоо боюнча — Нарында бүркүтчүлөрдүн шоусу: топко 13 100 сом ($150), турдун баасына кирбейт."
+              "description": "Эртең мененки тамак жана Нарынга 6 саатка жакын жол, жолдо түшкү тамак. Тур Нарында аяктайт. Каалоо боюнча — Нарында бүркүтчүлөрдүн шоусу, турдун баасына кирбейт; баасы аймакка жана турдун графигине жараша, бизден сураңыз."
             }
           ],
           "included": [
@@ -661,7 +661,7 @@
           ],
           "notIncluded": [
             "Атчан жүрүү үчүн кийим жана бут кийим",
-            "Нарында бүркүтчүлөрдүн шоусу (топко 13 100 сом ($150))",
+            "Нарында бүркүтчүлөрдүн шоусу (баасы суроо боюнча)",
             "Алкоголь",
             "Чай акы"
           ],
@@ -673,7 +673,7 @@
           "faq": [
             {
               "question": "Бүркүтчүлөрдүн шоусун кошсо болобу?",
-              "answer": "Ооба. Акыркы күнү Нарында бүркүтчүлөрдүн шоусун көрсө болот: топко 13 100 сом ($150), турдун баасына кирбейт."
+              "answer": "Ооба. Акыркы күнү Нарында бүркүтчүлөрдүн шоусун көрсө болот. Ал турдун баасына кирбейт: баасы аймакка жана турдун графигине жараша, ошондуктан суроо боюнча айтабыз."
             },
             {
               "question": "Көл-Суу үчүн уруксат керекпи?",
@@ -1189,7 +1189,7 @@
             "Flights",
             "Travel insurance",
             "Riding clothes and boots",
-            "Cultural programme in Naryn (13,100 som ($150) per group)",
+            "Cultural programme in Naryn (price on request)",
             "Alcohol",
             "Tips"
           ],
@@ -1277,7 +1277,7 @@
             "Авиабилеты",
             "Туристическая страховка",
             "Одежда и обувь для верховой езды",
-            "Культурная программа в Нарыне (13 100 сом ($150) за группу)",
+            "Культурная программа в Нарыне (цена по запросу)",
             "Алкоголь",
             "Чаевые"
           ],
@@ -1365,7 +1365,7 @@
             "Учак билеттери",
             "Саякат камсыздандыруусу",
             "Ат минүүгө кийим жана өтүк",
-            "Нарындагы маданий программа (топко 13 100 сом ($150))",
+            "Нарындагы маданий программа (баасы суроо боюнча)",
             "Алкоголь",
             "Чай акы"
           ],
