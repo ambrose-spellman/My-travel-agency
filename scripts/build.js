@@ -573,6 +573,21 @@ function testimonialsHtml(locale) {
 /* ------------------------------------------------------------------ */
 /* Page: Home
 /* ------------------------------------------------------------------ */
+/* One review on the home page: the joint photo with the traveller (r.avatar),
+   the first sentences of the quote, name (+ country) and trip (r.trip or the
+   default home.testimonialTrip). Every other review puts the photo on the right. */
+function reviewHtml(r, i, h) {
+  const photo = r.avatar
+    ? '<div class="review-hero__photo">' + img(r.avatar, { sizes: '(max-width: 880px) 100vw, 480px', alt: r.name + ' & Saikal' }) + '</div>'
+    : '';
+  return '<figure class="review-hero__item' + (i % 2 ? ' review-hero__item--flip' : '') + (photo ? '' : ' review-hero__item--nophoto') + '">' + photo +
+    '<div class="review-hero__text">' +
+      '<blockquote class="review-hero__quote">“' + firstSentences(r.quote, 3) + '”</blockquote>' +
+      '<figcaption class="review-hero__who"><span class="review-hero__name">' + r.name + (r.country ? ', ' + r.country : '') + '</span>' +
+      '<span class="review-hero__trip">' + (r.trip || h.testimonialTrip) + '</span></figcaption>' +
+    '</div></figure>';
+}
+
 /* The first n sentences of a text (for a short pull quote). */
 function firstSentences(text, n) {
   const parts = text.match(/[^.!?]+[.!?]+/g) || [text];
@@ -582,8 +597,13 @@ function firstSentences(text, n) {
 function buildHome(locale) {
   const h = UI[locale].home;
   const featured = TOURS.slice(0, 3);
-  /* Life on the Trail: landscapes plus our own photos from the tours */
-  const gallery = IMAGE_POOL.slice(0, 6).concat([
+  /* Life on the Trail: every photo in assets/images/life/ (sorted by file name);
+     until that folder has photos, the landscapes and tour photos below are used. */
+  const lifeDir = path.join(ROOT, 'assets/images/life');
+  const lifePhotos = fs.existsSync(lifeDir)
+    ? fs.readdirSync(lifeDir).filter(function (f_) { return RASTER_RE.test(f_); }).sort().map(function (f_) { return '/assets/images/life/' + f_; })
+    : [];
+  const gallery = lifePhotos.length ? lifePhotos : IMAGE_POOL.slice(0, 6).concat([
     '/assets/images/tours/bogoshtu-kelsuu-horse/img_3718.jpg',
     '/assets/images/tours/kazybek-tash-rabat-shaar-waterfall-horse/ind05364.jpg',
     '/assets/images/tours/kazybek-tash-rabat-shaar-waterfall-horse/mal-aidoo2.jpg',
@@ -699,18 +719,17 @@ ${SHOW_REGIONS_SECTION ? `
 
 ${h.testimonials.length ? `
 <section class="section section--white review-hero">
-  <div class="container review-hero__inner">
+  <div class="container">
     <p class="review-hero__eyebrow">${h.whatTravelersSayHeading}</p>
-    <blockquote class="review-hero__quote">“${firstSentences(h.testimonials[0].quote, 2)}”</blockquote>
-    <p class="review-hero__who">${h.testimonials[0].name} · ${h.testimonialTrip}</p>
+    ${h.testimonials.map(function (r, i) { return reviewHtml(r, i, h); }).join('\n    ')}
   </div>
 </section>` : ''}
 
 <section class="section section--black">
   <div class="container stack">
     <h2 class="text-center">${h.lifeOnTrailHeading}</h2>
-    <div class="gallery-grid">
-      ${gallery.map(function (src) { return '<div class="gallery-grid__item">' + img(src, { preset: 'gallery', alt: h.galleryAlt }) + '</div>'; }).join('\n      ')}
+    <div class="trail-masonry">
+      ${gallery.map(function (src) { return img(src, { sizes: '(max-width: 640px) 50vw, (max-width: 1060px) 33vw, 25vw', alt: h.galleryAlt }); }).join('\n      ')}
     </div>
   </div>
 </section>
@@ -1245,14 +1264,7 @@ function buildAbout(locale) {
   </div>
 </section>
 
-<section class="section section--white">
-  <div class="container stack">
-    <h2 class="text-center">${a.meetGuidesHeading}</h2>
-    <p class="text-center" style="color:var(--color-text-mute-2)">${a.meetGuidesText}</p>
-  </div>
-</section>
-
-<section class="section section--cream text-center">
+<section class="section section--white text-center">
   <div class="container max-w-800 stack--sm" style="align-items:center;display:flex;flex-direction:column">
     <h2 style="margin:0">${a.meetUsHeading}</h2>
     <p style="margin:0;font-size:18px;color:#8A3A1C">${a.meetUsText}</p>
@@ -1584,7 +1596,7 @@ function buildClientI18n() {
   LOCALES.forEach(function (locale) {
     perLocale[locale] = {
       resultsPrefix: locale === 'ru' ? 'Показано' : locale === 'ky' ? '' : 'Showing',
-      resultsWords: locale === 'ru' ? ['тур', 'тура', 'туров'] : locale === 'ky' ? ['маршрут', 'маршрут', 'маршрут'] : ['tour', 'tours', 'tours'],
+      resultsWords: locale === 'ru' ? ['тур', 'тура', 'туров'] : locale === 'ky' ? ['тур', 'тур', 'тур'] : ['tour', 'tours', 'tours'],
       resultsSuffix: locale === 'ky' ? 'көрсөтүлдү' : '',
       waDefaultMessage: UI[locale].common.waDefaultMessage,
       builderWaLabels: {

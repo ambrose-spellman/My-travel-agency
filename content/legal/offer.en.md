@@ -52,7 +52,7 @@ Cancellation and refund terms are set out on the [Cancellation & Refunds](/refun
 
 7.1. The Client is responsible for visas and entry requirements of the Kyrgyz Republic. An invitation letter is issued on request.
 
-7.2. Some routes (e.g. Kel-Suu lake) lie in the border zone, which can only be entered with a permit issued by the state authorities. The Tour operator applies for the permit on the Client's behalf. The Client sends a clear copy of their passport at least 20 days before the tour; the details must match the passport the Client travels with.
+7.2. Some routes (e.g. Kel-Suu lake) lie in the border zone, which can only be entered with a permit issued by the state authorities. The Tour operator applies for the permit on the Client's behalf. The Client sends a clear copy of their passport at least 30 days before the tour; the details must match the passport the Client travels with.
 
 7.3. The permit is personal and valid only for the dates and places stated in it. The Client carries the original passport throughout the tour and shows it at checkpoints on request.
 
@@ -60,9 +60,9 @@ Cancellation and refund terms are set out on the [Cancellation & Refunds](/refun
 
 ## 8. Safety and insurance
 
-8.1. The Tour operator holds civil liability insurance (policy No. ГПО 3531112600003).
+8.1. The Tour operator holds civil liability insurance for 1,000,000 KGS (policy No. ГПО 3531112600003).
 
-8.2. Each traveller must have personal travel insurance covering medical treatment, evacuation, horse riding and high-altitude trekking.
+8.2. The Tour operator recommends that each traveller has personal travel insurance covering medical treatment, evacuation, horse riding and high-altitude trekking. Insurance is not mandatory; without it, the cost of medical treatment and evacuation is paid by the traveller.
 
 8.3. The Client gives accurate information on health and riding experience and follows the guide's safety instructions.
 

@@ -1,7 +1,8 @@
 /*
  * Prepares tour photos before committing: run `npm run photos`.
  *
- * For every image in assets/images/tours/<slug>/:
+ * For every image in assets/images/tours/<slug>/, assets/images/life/ (home
+ * page "Life on the Trail") and assets/images/reviews/ (traveller photos):
  *  - gives it a URL-safe name (lowercase, no spaces or brackets);
  *  - if it is larger than MAX_SIDE px or MAX_BYTES, copies the original to
  *    ../AtBashyTours-photo-originals/<slug>/ and replaces it with a resized
@@ -17,6 +18,7 @@ sharp.cache(false); // otherwise Windows keeps the files locked and renames fail
 
 const ROOT = path.resolve(__dirname, '..');
 const TOURS_DIR = path.join(ROOT, 'assets/images/tours');
+const EXTRA_DIRS = ['assets/images/life', 'assets/images/reviews'].map(function (d) { return path.join(ROOT, d); });
 const BACKUP_DIR = path.resolve(ROOT, '..', 'AtBashyTours-photo-originals');
 const MAX_SIDE = 2400;
 const MAX_BYTES = 1.5 * 1024 * 1024;
@@ -72,9 +74,11 @@ async function processFile(dir, file, taken) {
 
 async function main() {
   let changed = 0;
-  for (const slug of fs.readdirSync(TOURS_DIR)) {
-    const dir = path.join(TOURS_DIR, slug);
-    if (!fs.statSync(dir).isDirectory()) continue;
+  const dirs = fs.readdirSync(TOURS_DIR).map(function (slug) { return path.join(TOURS_DIR, slug); })
+    .filter(function (d) { return fs.statSync(d).isDirectory(); })
+    .concat(EXTRA_DIRS.filter(function (d) { return fs.existsSync(d); }));
+  for (const dir of dirs) {
+    const slug = path.relative(path.join(ROOT, 'assets/images'), dir).replace(/\\/g, '/');
     const files = fs.readdirSync(dir).filter(function (f) { return RASTER_RE.test(f); }).sort();
     const taken = new Set();
     for (const file of files) {
