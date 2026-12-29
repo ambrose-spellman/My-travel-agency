@@ -195,6 +195,155 @@
       }
     },
     {
+      "id": "chon-kemin",
+      "slug": "chon-kemin",
+      "heroImage": "/assets/images/destinations/chon-kemin2.jpg",
+      "tileImage": "/assets/images/destinations/chon-kemin1.jpg",
+      "i18n": {
+        "en": {
+          "name": "Chong-Kemin",
+          "short": "A national park of forested gorges, wild birds and quiet horse trails, a short drive from Bishkek",
+          "about": "Chong-Kemin National Park protects a long mountain valley in the Chuy region, between the Kungei Ala-Too and Zailiysky Ala-Too ranges. Spruce forests, steep gorges and a fast river make it one of the most beautiful places close to the capital. The park is home to wild animals and birds that roam freely, so it is a favourite spot for wildlife photography. We take guests here all year round, including in winter.",
+          "info": [
+            {
+              "k": "Best time",
+              "v": "All year"
+            },
+            {
+              "k": "From Bishkek",
+              "v": "About 3 hours by car"
+            },
+            {
+              "k": "Activities",
+              "v": "Horse rides, hiking, wildlife photography"
+            },
+            {
+              "k": "Difficulty",
+              "v": "Easy"
+            }
+          ],
+          "highlights": [
+            {
+              "t": "Chong-Kemin National Park",
+              "d": "Forested gorges, mountain streams and wide meadows along a valley that stays quiet even in summer. Easy walks start right from the guesthouses.",
+              "img": "/assets/images/destinations/chon-kemin3.jpg"
+            },
+            {
+              "t": "Wildlife photography",
+              "d": "The animals of the park live here freely, and wild birds are easy to spot along the river and forest edges. Bring a long lens and patience: early morning is the best time.",
+              "img": "/assets/images/destinations/chon-kemin2.jpg"
+            },
+            {
+              "t": "Horse rides",
+              "d": "2–4 hour rides through the national park with a local horseman, in summer across green meadows and in winter through the snowy valley. Suitable for beginners.",
+              "img": "/assets/images/destinations/chon-kemin1.jpg"
+            }
+          ],
+          "gettingThere": "Chong-Kemin is reached from Bishkek along the road to Issyk-Kul, turning into the Chong-Kemin valley near the town of Kemin. The road into the valley is paved for most of the way.",
+          "gettingThereBullets": [
+            "Private car transfer from Bishkek (included in our tours)",
+            "Easy to combine with Issyk-Kul or a winter trip in the Chuy region",
+            "Horse rides are arranged on request, all year round"
+          ],
+          "ctaTitle": "Ready to Explore Chong-Kemin?"
+        },
+        "ru": {
+          "name": "Чон-Кемин",
+          "short": "Национальный парк с лесистыми ущельями, дикими птицами и тихими конными тропами недалеко от Бишкека",
+          "about": "Национальный парк Чон-Кемин охраняет длинную горную долину в Чуйской области, между хребтами Кунгей Ала-Тоо и Заилийский Ала-Тау. Еловые леса, крутые ущелья и быстрая река делают его одним из самых красивых мест рядом со столицей. В парке свободно живут дикие животные и птицы, поэтому сюда любят приезжать на фотоохоту. Мы возим гостей сюда круглый год, в том числе зимой.",
+          "info": [
+            {
+              "k": "Лучшее время",
+              "v": "Круглый год"
+            },
+            {
+              "k": "Из Бишкека",
+              "v": "Около 3 часов на машине"
+            },
+            {
+              "k": "Активности",
+              "v": "Конные прогулки, пешие прогулки, фотоохота"
+            },
+            {
+              "k": "Сложность",
+              "v": "Лёгкая"
+            }
+          ],
+          "highlights": [
+            {
+              "t": "Национальный парк Чон-Кемин",
+              "d": "Лесистые ущелья, горные ручьи и широкие луга вдоль долины, где тихо даже летом. Лёгкие прогулки начинаются прямо от гостевых домов.",
+              "img": "/assets/images/destinations/chon-kemin3.jpg"
+            },
+            {
+              "t": "Фотоохота",
+              "d": "Обитатели парка живут здесь на свободе, а диких птиц легко увидеть у реки и на опушках леса. Возьмите длиннофокусный объектив и терпение: лучшее время — раннее утро.",
+              "img": "/assets/images/destinations/chon-kemin2.jpg"
+            },
+            {
+              "t": "Конные прогулки",
+              "d": "Прогулки на 2–4 часа по национальному парку с местным конюхом: летом по зелёным лугам, зимой по заснеженной долине. Подходят новичкам.",
+              "img": "/assets/images/destinations/chon-kemin1.jpg"
+            }
+          ],
+          "gettingThere": "До Чон-Кемина едут из Бишкека по дороге на Иссык-Куль и сворачивают в долину Чон-Кемин у города Кемин. Дорога в долину большей частью асфальтированная.",
+          "gettingThereBullets": [
+            "Трансфер из Бишкека на частной машине (входит в наши туры)",
+            "Легко совместить с Иссык-Кулем или зимней поездкой по Чуйской области",
+            "Конные прогулки организуем по запросу круглый год"
+          ],
+          "ctaTitle": "Готовы открыть Чон-Кемин?"
+        },
+        "ky": {
+          "name": "Чоң-Кемин",
+          "short": "Токойлуу капчыгайлары, жапайы куштары жана тынч ат жолдору бар улуттук парк, Бишкекке жакын",
+          "about": "Чоң-Кемин улуттук паркы Чүй облусундагы Күнгөй Ала-Тоо менен Иле Ала-Тоосунун ортосундагы узун тоо өрөөнүн коргойт. Карагай токойлору, тик капчыгайлар жана шар агын дарыя аны борборго жакын эң кооз жерлердин бирине айлантат. Паркта жапайы жаныбарлар менен куштар эркин жашайт, ошондуктан бул жерге фотоаңчылыкка келгенди жакшы көрүшөт. Биз бул жакка конокторду жыл бою, анын ичинде кышында да алып барабыз.",
+          "info": [
+            {
+              "k": "Эң жакшы мезгил",
+              "v": "Жыл бою"
+            },
+            {
+              "k": "Бишкектен",
+              "v": "Унаа менен 3 саатка жакын"
+            },
+            {
+              "k": "Кылчу нерселер",
+              "v": "Ат сейили, жөө сейилдөө, фотоаңчылык"
+            },
+            {
+              "k": "Татаалдыгы",
+              "v": "Жеңил"
+            }
+          ],
+          "highlights": [
+            {
+              "t": "Чоң-Кемин улуттук паркы",
+              "d": "Жайында да тынч болгон өрөөндүн боюндагы токойлуу капчыгайлар, тоо булактары жана кенен шалбаалар. Жеңил сейилдөөлөр конок үйлөрдүн жанынан эле башталат.",
+              "img": "/assets/images/destinations/chon-kemin3.jpg"
+            },
+            {
+              "t": "Фотоаңчылык",
+              "d": "Парктын жаныбарлары бул жерде эркин жашайт, ал эми жапайы куштарды дарыянын жээгинен жана токойдун четинен оңой көрүүгө болот. Узун фокустуу объектив жана сабыр алыңыз: эң жакшы убакыт — эрте таң.",
+              "img": "/assets/images/destinations/chon-kemin2.jpg"
+            },
+            {
+              "t": "Ат сейили",
+              "d": "Жергиликтүү атчы менен улуттук парк боюнча 2–4 сааттык ат сейили: жайында жашыл шалбаалар аркылуу, кышында кар баскан өрөөн аркылуу. Жаңы баштагандарга ылайыктуу.",
+              "img": "/assets/images/destinations/chon-kemin1.jpg"
+            }
+          ],
+          "gettingThere": "Чоң-Кеминге Бишкектен Ысык-Көлгө кеткен жол менен барып, Кемин шаарынын жанынан Чоң-Кемин өрөөнүнө бурулушат. Өрөөнгө кеткен жолдун көбү асфальт.",
+          "gettingThereBullets": [
+            "Бишкектен жеке унаа менен трансфер (турлардын баасына кирет)",
+            "Ысык-Көл же Чүй облусу боюнча кышкы сапар менен оңой айкалыштырууга болот",
+            "Ат сейилин жыл бою суроо боюнча уюштурабыз"
+          ],
+          "ctaTitle": "Чоң-Кеминди кыдырууга даярсызбы?"
+        }
+      }
+    },
+    {
       "id": "issyk-kul",
       "slug": "issyk-kul",
       "heroImage": "https://images.unsplash.com/photo-1675157935570-e04938711f1e?auto=format&fit=crop&w=1400&q=80",

@@ -198,6 +198,7 @@ function poolImage(seed) { return IMAGE_POOL[((seed % IMAGE_POOL.length) + IMAGE
 
 const DEST_REGION_MAP = {
   'chuy': ['Chuy'],
+  'chon-kemin': ['Chuy'],
   'issyk-kul': ['Issyk-Kul'],
   'naryn': ['Naryn', 'At-Bashy', 'Kel-Suu', 'Song-Kul'],
   'talas': [],

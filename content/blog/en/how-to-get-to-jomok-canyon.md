@@ -57,7 +57,7 @@ As far as we know there are no shops or cafes at the canyon itself, so buy water
 
 **Time of day.** Come in the early morning or the last two to three hours before sunset. Low sun makes the red rock glow and gives the ridges depth in photos. At midday in July and August there is no shade at all and it can be above 30 °C, and the colours look flat.
 
-**Season.** The canyon is open all year, and snow is rare at this level. May, June, September and early October are the most comfortable months for walking. Midsummer is fine if you avoid the middle of the day. In winter it is cold and windy, but the light can be beautiful and you will have the place almost to yourself.
+**Season.** The canyon is open all year, and snow is rare at this level. May, June, September and early October are the most comfortable months for walking. Midsummer is fine if you avoid the middle of the day. In winter it is cold and windy, but the light can be beautiful and you will have the place almost to yourself. For the rest of the country, see our [month-by-month guide to the best time to visit Kyrgyzstan](/blog/best-time-to-visit-kyrgyzstan/).
 
 ## How long do you need at Skazka Canyon?
 

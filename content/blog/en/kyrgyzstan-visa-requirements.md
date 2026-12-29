@@ -120,7 +120,7 @@ Visa-free children travel on their own passports under the same rules. For e-vis
 No, as long as you stay in the international transit area, according to the e-visa portal.
 
 **Do I need travel insurance to enter Kyrgyzstan?**
-We do not require it for our tours, but we strongly recommend insurance that covers horse riding and mountain areas above 3,000 m. Our company holds civil liability insurance for 1,000,000 som.
+It is not required for our tours, but we recommend insurance that covers horse riding and mountain areas above 3,000 m. Our company holds civil liability insurance for 1,000,000 som.
 
 **Does a 10-day tour fit into the visa-free period?**
 Yes. Our tours run from 1 to 16 days, well inside 30 days. Just count any extra days you spend in Bishkek, Issyk-Kul or Osh before and after.
