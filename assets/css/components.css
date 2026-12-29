@@ -370,6 +370,8 @@
 .article-body ul { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
 .article-body ul li { font-size: 18px; line-height: 1.6; color: var(--color-text-mute-3); }
 .article-body strong { color: var(--color-ink); }
+.article-body a { color: var(--color-gold); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; font-weight: 600; }
+.article-body a:hover { color: var(--color-forest); }
 
 /* Destination card (image tile with overlay) */
 .dest-tile {

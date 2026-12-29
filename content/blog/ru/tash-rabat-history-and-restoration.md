@@ -19,7 +19,6 @@ relatedTourSlugs:
   - achakaiyndy-tash-rabat-chatyr-kol-horse
   - kazybek-tash-rabat-shaar-waterfall-horse
   - kazybek-tash-rabat-hiking
-  - tash-rabat-arpa-aksay-kelsuu-4x4
 ---
 
 Таш-Рабат — каменный караван-сарай, спрятанный в тихой боковой долине Нарынской области на высоте около 3200 м — одно из лучше всего сохранившихся исторических зданий Кыргызстана и редкая остановка на древнем Шёлковом пути, которую до сих пор можно пройти насквозь.

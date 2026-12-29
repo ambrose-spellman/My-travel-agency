@@ -16,7 +16,6 @@ relatedTourSlugs:
   - achakaiyndy-tash-rabat-chatyr-kol-horse
   - kazybek-tash-rabat-shaar-waterfall-horse
   - kazybek-tash-rabat-hiking
-  - tash-rabat-arpa-aksay-kelsuu-4x4
 ---
 
 Таш-Рабат — Нарын облусундагы тынч капчыгайда, болжол менен 3200 м бийиктикте жашынган таш кербен сарай. Ал — Кыргызстандагы эң жакшы сакталган тарыхый имараттардын бири жана байыркы Жибек жолундагы азыркыга чейин ичин кыдырып чыгууга мүмкүн болгон сейрек бекеттердин бири.

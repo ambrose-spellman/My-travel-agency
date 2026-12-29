@@ -13,7 +13,7 @@ gallery: []
 publishDate: '2026-10-17'
 relatedTourSlugs:
   - bogoshtu-kelsuu-horse
-  - tash-rabat-arpa-aksay-kelsuu-4x4
+  - song-kul-kelsuu-roadtrip
 ---
 
 We arrange border permits for every guest traveling with us into Kyrgyzstan's border zones — including Aksai, the Arpa valley, Kel-Suu, Chatyr-Kol, Enilchek and other destinations. You don't need to navigate the paperwork yourself: we prepare and arrange the permit before your trip.

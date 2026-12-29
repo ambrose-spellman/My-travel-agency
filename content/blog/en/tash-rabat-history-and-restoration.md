@@ -19,7 +19,6 @@ relatedTourSlugs:
   - achakaiyndy-tash-rabat-chatyr-kol-horse
   - kazybek-tash-rabat-shaar-waterfall-horse
   - kazybek-tash-rabat-hiking
-  - tash-rabat-arpa-aksay-kelsuu-4x4
 ---
 
 Tash-Rabat is a stone caravanserai tucked into a quiet side valley in the Naryn region, at around 3,200 m — one of the best-preserved historic buildings in Kyrgyzstan and a rare stop on the old Silk Road that you can still walk through today.
