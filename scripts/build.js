@@ -52,7 +52,13 @@ function loadArticles() {
   const enDir = path.join(ROOT, 'content/blog/en');
   const slugs = fs.readdirSync(enDir)
     .filter(function (f) { return f.endsWith('.md'); })
-    .map(function (f) { return f.replace(/\.md$/, ''); });
+    .map(function (f) { return f.replace(/\.md$/, ''); })
+    .filter(function (slug) {
+      /* an article still being written (not in every language yet) is skipped, not fatal */
+      const missing = LOCALES.filter(function (l) { return !fs.existsSync(path.join(ROOT, 'content/blog', l, slug + '.md')); });
+      if (missing.length) console.warn('blog article skipped, missing ' + missing.join(', ') + ': ' + slug);
+      return missing.length === 0;
+    });
 
   return slugs.map(function (slug) {
     const i18n = {};
@@ -1351,27 +1357,62 @@ function articleListItemHtml(article, locale) {
 </article>`;
 }
 
+/* Blog index is paginated: BLOG_PAGE_SIZE articles per page, newest first.
+   Page 1 is /blog/, the next ones /blog/page/2/, /blog/page/3/ ... The page
+   switcher only appears once there are more articles than fit on one page. */
+const BLOG_PAGE_SIZE = 10;
+const PAGER_LABELS = {
+  en: { prev: '← Previous', next: 'Next →', nav: 'Blog pages' },
+  ru: { prev: '← Назад', next: 'Вперёд →', nav: 'Страницы блога' },
+  ky: { prev: '← Артка', next: 'Алдыга →', nav: 'Блогдун барактары' }
+};
+function sortedArticles() {
+  return ARTICLES.slice().sort(function (a, b) { return String(b.publishDate || '').localeCompare(String(a.publishDate || '')); });
+}
+function blogPagePath(n) { return n === 1 ? '/blog/' : '/blog/page/' + n + '/'; }
+function blogPageCount() { return Math.max(1, Math.ceil(ARTICLES.length / BLOG_PAGE_SIZE)); }
+function blogPagerHtml(locale, page, pages) {
+  if (pages < 2) return '';
+  const L = PAGER_LABELS[locale] || PAGER_LABELS.en;
+  const href = function (n) { return localePath(locale, blogPagePath(n)); };
+  const items = [];
+  if (page > 1) items.push('<a class="pager__link" rel="prev" href="' + href(page - 1) + '">' + L.prev + '</a>');
+  for (let n = 1; n <= pages; n++) {
+    items.push(n === page
+      ? '<span class="pager__link pager__link--current" aria-current="page">' + n + '</span>'
+      : '<a class="pager__link" href="' + href(n) + '">' + n + '</a>');
+  }
+  if (page < pages) items.push('<a class="pager__link" rel="next" href="' + href(page + 1) + '">' + L.next + '</a>');
+  return '<nav class="pager" aria-label="' + L.nav + '">' + items.join('') + '</nav>';
+}
+
 function buildBlogIndex(locale) {
   const bi = UI[locale].blogIndex;
-  const body = `
+  const all = sortedArticles();
+  const pages = blogPageCount();
+  for (let page = 1; page <= pages; page++) {
+    const list = all.slice((page - 1) * BLOG_PAGE_SIZE, page * BLOG_PAGE_SIZE);
+    const body = `
 <section class="section--tight section--bg" style="padding-top:80px">
   <div class="container">
     <h1 style="max-width:820px;margin:0 auto 8px">${bi.heroTitle}</h1>
     <p style="max-width:820px;margin:0 auto 32px;font-size:16px;color:var(--color-text-muted)">${bi.heroSubtitle}</p>
     <div class="article-list">
-      ${ARTICLES.map(function (a) { return articleListItemHtml(a, locale); }).join('\n')}
+      ${list.map(function (a) { return articleListItemHtml(a, locale); }).join('\n')}
     </div>
+    ${blogPagerHtml(locale, page, pages)}
   </div>
 </section>`;
 
-  layout({
-    path: '/blog/',
-    title: bi.pageTitle,
-    description: bi.pageDescription,
-    image: '/assets/images/destinations/kel-suu-valley.jpg',
-    activeHref: '/blog/',
-    body: body
-  }, locale);
+    layout({
+      path: blogPagePath(page),
+      title: page === 1 ? bi.pageTitle : bi.pageTitle + ' — ' + page,
+      description: bi.pageDescription,
+      image: '/assets/images/destinations/kel-suu-valley.jpg',
+      activeHref: '/blog/',
+      body: body
+    }, locale);
+  }
 }
 
 function buildArticleDetail(article, locale) {
@@ -1557,7 +1598,8 @@ function buildSitemapAndRobots() {
     .concat(LEGAL_PAGES.map(function (p) { return '/' + p.key + '/'; }))
     .concat(TOURS.map(function (t_) { return '/tours/' + t_.slug + '/'; }))
     .concat(DESTINATIONS.map(function (d) { return '/destinations/' + d.slug + '/'; }))
-    .concat(ARTICLES.map(function (a) { return '/blog/' + a.slug + '/'; }));
+    .concat(ARTICLES.map(function (a) { return '/blog/' + a.slug + '/'; }))
+    .concat(Array.from({ length: blogPageCount() - 1 }, function (_, i) { return blogPagePath(i + 2); }));
 
   const today = new Date().toISOString().slice(0, 10);
   const entries = [];

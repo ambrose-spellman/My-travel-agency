@@ -793,3 +793,9 @@
   .faq-split .accordion-item { padding: 0 20px; }
   .faq-split .accordion-item__trigger { font-size: 16px; min-height: 72px; }
 }
+
+/* Blog index page switcher (shown only when there is more than one page) */
+.pager { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 820px; margin: 40px auto 0; }
+.pager__link { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--color-border); background: var(--color-white); color: var(--color-ink); font-weight: 600; text-decoration: none; }
+.pager__link:hover { border-color: var(--color-gold); }
+.pager__link--current { background: var(--color-gold); border-color: var(--color-gold); color: var(--color-forest); }
