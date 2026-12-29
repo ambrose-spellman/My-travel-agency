@@ -66,7 +66,7 @@ A border permit is required to visit areas along Kyrgyzstan’s borders with Chi
 - **Cost:** $25 per person
 - **Processing time:** 4 to 7 days after documents are submitted
 - **Validity:** 30 days
-- **When to apply:** at least 2 weeks before your planned trip into the border zone
+- **When to apply:** send us your passport copy at least 30 days before the tour starts
 - **Format:** an original paper document with stamps and signatures — a digital copy is not accepted at checkpoints
 
 ## What we need from you

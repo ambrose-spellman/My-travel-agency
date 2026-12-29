@@ -799,7 +799,8 @@ const UI = {
       backToBlog: '← Бардык колдонмолор',
       ctaHeading: 'Сапар пландап жатасызбы?',
       ctaText: 'Бизге WhatsApp аркылуу жазыңыз, чоо-жайын тактоого жардам беребиз.',
-      ctaBtn: 'WhatsApp аркылуу суроо'
+      ctaBtn: 'WhatsApp аркылуу суроо',
+      galleryHeading: 'Жердин сүрөттөрү'
     },
     contact: {
       heroTitle: 'Байланыш',
