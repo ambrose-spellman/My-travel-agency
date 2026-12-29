@@ -27,6 +27,6 @@ The site has been studied for nearly a century. An expedition led by B. M. Ziman
 
 Important if you're planning a visit: as of 2023, Tash-Rabat is undergoing a new round of restoration and conservation work under the Kyrgyz government's heritage program for 2023-2027 (approved by Cabinet of Ministers decree No. 701, 22 December 2023). The goal is to stabilize the structure and make it safe for future visitors.
 
-While work is underway, some areas of the complex are temporarily fenced off, and the Ministry of Culture, Information and Youth Policy has asked visitors to hold off on visiting until the main stages of restoration are finished. The restrictions are temporary and are about safety and protecting the monument, not a permanent closure.
+The main works are expected to be finished by spring 2027. You can already visit Tash-Rabat: until the work is complete, some areas of the complex may be temporarily fenced off, for safety and to protect the monument. The road to the caravanserai is now almost fully paved — see our guide on [how to get to Tash-Rabat](/blog/how-to-get-to-tash-rabat/).
 
 We're following the official updates and will let you know on each tour page once full access reopens. If you're planning a trip that includes Tash-Rabat, message us on WhatsApp and we'll tell you the current situation for your dates.

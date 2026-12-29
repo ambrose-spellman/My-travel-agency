@@ -229,7 +229,7 @@ const UI = {
       faqMore: [
         { q: 'How do I book?', a: 'Send us your dates and group size on WhatsApp. We confirm availability and send the itinerary and payment details.' },
         { q: 'Do I need a permit for Kel-Suu?', a: 'Yes, Kel-Suu is in the border zone. We arrange the permit; send us a clear copy of your passport at least 30 days before the trip.' },
-        { q: 'Can you pick me up in Bishkek?', a: 'Yes, transfers from Bishkek to At-Bashy and back are part of our tours.' },
+        { q: 'Can you pick me up in Bishkek?', a: 'Yes, on request for an extra charge: 5,000 som for the whole car, or a seat in a shared taxi from Bishkek to Naryn for 1,000 som. Our tours start in Naryn, where we pick you up, or in At-Bashy. We can also help you with the marshrutka from Bishkek to At-Bashy.' },
         { q: 'Is there mobile signal on the route?', a: 'In villages, yes. On the high pastures and at Kel-Suu it is usually weak.' }
       ],
       stillQuestionsHeading: 'Still Have Questions?',
@@ -506,7 +506,7 @@ const UI = {
       faqMore: [
         { q: 'Как забронировать?', a: 'Пришлите нам даты и размер группы в WhatsApp. Мы подтвердим наличие мест и вышлем маршрут и детали оплаты.' },
         { q: 'Нужен ли пропуск для Кёль-Суу?', a: 'Да, Кёль-Суу находится в приграничной зоне. Мы оформляем пропуск — пришлите данные паспорта минимум за 30 дней до поездки.' },
-        { q: 'Можете забрать меня в Бишкеке?', a: 'Да, трансферы из Бишкека в Ат-Баши и обратно включены в наши туры.' },
+        { q: 'Можете забрать меня в Бишкеке?', a: 'Да, по запросу за доплату: 5 000 сом за всю машину или место в такси из Бишкека до Нарына за 1 000 сом. Наши туры начинаются в Нарыне, где мы вас встречаем, или в Ат-Баши. Можем также подсказать, как доехать на маршрутке из Бишкека в Ат-Баши.' },
         { q: 'Есть ли сотовая связь на маршруте?', a: 'В сёлах — да. На высокогорных пастбищах и у Кёль-Суу сигнал обычно слабый.' }
       ],
       stillQuestionsHeading: 'Остались вопросы?',
@@ -779,7 +779,7 @@ const UI = {
       faqMore: [
         { q: 'Кантип брондосо болот?', a: 'Сапардын күндөрүн жана топтун санын бизге WhatsApp аркылуу жөнөтүңүз. Биз бош орундардын бар-жогун тастыктап, маршрут менен төлөм шарттарын жиберебиз.' },
         { q: 'Көл-Суу үчүн чек ара уруксаты керекпи?', a: 'Ооба, Көл-Суу чек ара тилкесинде жайгашкан. Чек ара уруксатын биз жасайбыз; сапарга чейин кеминде 30 күн мурун паспортуңуздун так, даана көчүрмөсүн бизге жөнөтүңүз.' },
-        { q: 'Мени Бишкектен алып кете аласыздарбы?', a: 'Ооба, Бишкектен Ат-Башыга чейин жана кайра артка трансфер биздин турларга кирет.' },
+        { q: 'Мени Бишкектен алып кете аласыздарбы?', a: 'Ооба, суроо боюнча кошумча акыга: бүт унаа үчүн 5 000 сом же Бишкектен Нарынга чейин таксиден 1 000 сомго орун. Биздин турлар Нарындан башталат, ал жерден сизди тосуп алабыз, же Ат-Башыдан. Бишкектен Ат-Башыга маршрутка менен кантип жетүү керектигин да айтып беребиз.' },
         { q: 'Маршрутта уюлдук байланыш барбы?', a: 'Айылдарда бар. Бийик жайлоолордо жана Көл-Сууда сигнал адатта начар же жок болот.' }
       ],
       stillQuestionsHeading: 'Дагы эле суроолоруңуз барбы?',

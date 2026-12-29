@@ -16,7 +16,7 @@ Status: `idea` → `next` → `written YYYY-MM-DD` → `published YYYY-MM-DD`
 |---|---|---|---|
 | published 2026-12-29 (slug: kyrgyzstan-visa-requirements) | kyrgyzstan visa / visa free countries | Every trip starts here; huge search volume | Practical Info, Tash-Rabat / Kel-Suu horse tours |
 | written 2026-12-29 (slug: best-time-to-visit-kyrgyzstan) | best time to visit kyrgyzstan (by month) | Planning stage; leads to season tours | Song-Kul, Kel-Suu tours |
-| idea | how to get to tash rabat from bishkek / naryn | Our home route | Tash-Rabat horse tours |
+| written 2026-12-29 (slug: how-to-get-to-tash-rabat) | how to get to tash rabat from bishkek / naryn | Our home route | Tash-Rabat horse tours |
 | idea | song kul lake: how to get there, yurt camps | Very popular destination | Song-Kul horse tours |
 | idea | horse trekking in kyrgyzstan for beginners | Our main product | Horse tours |
 | idea | chatyr kol lake permit and how to visit | Border zone, needs us | Tash-Rabat / Chatyr-Kol tour |

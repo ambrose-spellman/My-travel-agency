@@ -31,7 +31,7 @@ The canyon floor sits around 1,700 m, only a little higher than the lake (about 
 
 **By car or with a driver.** Bishkek to Balykchy is about 180 km (2.5 to 3 hours), then about 120 km along the south shore to the turnoff (around 2 hours). Plan on 5 to 6 hours with a short stop, so a same-day return from Bishkek is a very long day. Most people sleep on the south shore (Tosor, Tamga, Kaji-Say or Bokonbaevo) or continue to Karakol.
 
-**By public transport.** From Bishkek's Western Bus Station, minibuses (marshrutkas) and shared taxis go to Balykchy. In Balykchy, change to a minibus heading east along the south shore (towards Bokonbaevo, Kaji-Say or Karakol) and ask the driver to stop at "Skazka". Not every vehicle goes the whole way, so check the destination before you get in. Expect a full day of travel.
+**By public transport.** From Bishkek's new intercity bus station (Almaty-Atinskaya St. 1/1), minibuses (marshrutkas) and shared taxis go to Balykchy. In Balykchy, change to a minibus heading east along the south shore (towards Bokonbaevo, Kaji-Say or Karakol) and ask the driver to stop at "Skazka". Not every vehicle goes the whole way, so check the destination before you get in. Expect a full day of travel.
 
 ## How to get to Skazka Canyon from Karakol
 
